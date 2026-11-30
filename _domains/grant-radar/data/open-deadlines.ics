@@ -1555,6 +1555,51 @@ URL:https://outlaygrants.com/g/364278/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:grant-radar-363419@outlaygrants.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Closes: Fiscal Year (FY) 2027 Service Area Competition (SAC)
+DESCRIPTION:Health Resources and Services Administration | Max: $19\,182\,
+ 000\nDeadline: 2026-12-30 23:59 UTC-05:00\nDetails: https://outlaygrants.
+ com/g/363419/\nOfficial notice: https://www.grants.gov/search-results-det
+ ail/363419\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
+ -12-01. U.S. government work\; public domain in the United States (17 U.S
+ .C. 105). Unofficial\; always check the official notice.
+URL:https://outlaygrants.com/g/363419/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-364299@outlaygrants.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Closes: Fiscal Year (FY) 2027 Service Area Competition (SAC)
+DESCRIPTION:Health Resources and Services Administration | Max: $6\,676\,0
+ 00\nDeadline: 2026-12-30 23:59 UTC-05:00\nDetails: https://outlaygrants.c
+ om/g/364299/\nOfficial notice: https://www.grants.gov/search-results-deta
+ il/364299\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-
+ 12-01. U.S. government work\; public domain in the United States (17 U.S.
+ C. 105). Unofficial\; always check the official notice.
+URL:https://outlaygrants.com/g/364299/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-363420@outlaygrants.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Closes: Fiscal Year (FY) 2027 Service Area Competition (SAC)
+DESCRIPTION:Health Resources and Services Administration | Max: $22\,024\,
+ 900\nDeadline: 2026-12-30 23:59 UTC-05:00\nDetails: https://outlaygrants.
+ com/g/363420/\nOfficial notice: https://www.grants.gov/search-results-det
+ ail/363420\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
+ -12-01. U.S. government work\; public domain in the United States (17 U.S
+ .C. 105). Unofficial\; always check the official notice.
+URL:https://outlaygrants.com/g/363420/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:grant-radar-361169@outlaygrants.com
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261231
