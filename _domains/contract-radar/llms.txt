@@ -15,7 +15,7 @@ Guides are researched from official sources, cite them, and are reviewed regular
 - [Federal Contract Opportunities by Agency](https://setasidebrief.com/agency/): Open federal contract opportunities grouped by buying department and agency, such as Defense, Veterans Affairs, Agriculture and GSA.
 - [Federal Contract Opportunities by Notice Type](https://setasidebrief.com/notice-type/): Open federal contract opportunities by SAM.gov notice type: solicitations, combined synopsis/solicitations, presolicitations, sources sought and special…
 - [Federal Contract Opportunities by Product/Service Code (PSC)](https://setasidebrief.com/psc/): Open federal contract opportunities grouped by PSC: 4-digit supply classes, 2-digit supply groups and lettered service codes, sorted by number of open…
-- [Weekly stats: federal small-business set-aside contract opportunities](https://setasidebrief.com/stats/): As of Dec 3, 2026, our daily copy of SAM.gov Contract Opportunities (U.S. General Services Administration) lists 2,979 open opportunities. 1,162 close
+- [Weekly stats: federal small-business set-aside contract opportunities](https://setasidebrief.com/stats/): As of Dec 3, 2026, our daily copy of SAM.gov Contract Opportunities (U.S. General Services Administration) lists 2,979 open opportunities. 1,164 close
 - [Free downloads: deadline calendar, CSV and embed](https://setasidebrief.com/data/): Free downloads of open federal small-business set-aside contract opportunities deadlines: subscribe to an .ics calendar, get a daily CSV, or embed the next
 
 ## About the data
