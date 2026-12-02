@@ -11,54 +11,6 @@ X-WR-CALDESC:Deadlines from Find a Tender and Contracts Finder (UK governm
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:uk-tenders-fts-079196@standstill.uk
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Standby Power Generator Replacement for Research Buildings
-DESCRIPTION:MHRA | Max: £860\,000\nDeadline: 2026-12-02 17:00 UTC\nDetail
- s: https://standstill.uk/o/fts-079196/\nOfficial notice: https://www.find
- -tender.service.gov.uk/Notice/101696-2026\nSource: Find a Tender and Cont
- racts Finder (UK government)\, retrieved 2026-12-03. Contains public sect
- or information licensed under the Open Government Licence v3.0. Unofficia
- l\; always check the official notice.
-URL:https://standstill.uk/o/fts-079196/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-079062@standstill.uk
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Partners in Care and Health – External Evaluation of the
-  Continuous Improvement Programme 2026-29
-DESCRIPTION:Improvement and Development Agency for Local Government (IDeA)
-  | Max: £125\,000\nDeadline: 2026-12-02 17:00 UTC\nDetails: https://stan
- dstill.uk/o/fts-079062/\nOfficial notice: https://www.find-tender.service
- .gov.uk/Notice/101289-2026\nSource: Find a Tender and Contracts Finder (U
- K government)\, retrieved 2026-12-03. Contains public sector information 
- licensed under the Open Government Licence v3.0. Unofficial\; always chec
- k the official notice.
-URL:https://standstill.uk/o/fts-079062/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07b6ec@standstill.uk
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: AM_1522 - Learning platform solution and supporting servic
- es\, Colombia
-DESCRIPTION:British Council | Max: £1\,000\,000\nDeadline: 2026-12-02 19:
- 01 UTC\nDetails: https://standstill.uk/o/fts-07b6ec/\nOfficial notice: ht
- tps://www.find-tender.service.gov.uk/Notice/105899-2026\nSource: Find a T
- ender and Contracts Finder (UK government)\, retrieved 2026-12-03. Contai
- ns public sector information licensed under the Open Government Licence v
- 3.0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-07b6ec/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:uk-tenders-fts-07b37b@standstill.uk
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
