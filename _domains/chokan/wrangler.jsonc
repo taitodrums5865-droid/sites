@@ -1,0 +1,13 @@
+{
+  "name": "site-chokan",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./"
+  },
+  "routes": [
+    {
+      "pattern": "chokan.aobaworks.com",
+      "custom_domain": true
+    }
+  ]
+}
