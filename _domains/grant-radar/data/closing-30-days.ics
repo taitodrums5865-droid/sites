@@ -11,85 +11,8 @@ X-WR-CALDESC:Deadlines from Grants.gov (U.S. federal government)\, via Out
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:grant-radar-361418@outlaygrants.com
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Closes: Great Lakes Restoration Initiative: Community Forest and O
- pen Space Conservation Program
-DESCRIPTION:Forest Service | Max: $1\,000\,000\nDeadline: 2026-12-08 23:59
-  UTC-05:00\nDetails: https://www.grants.gov/search-results-detail/361418\
- nOfficial notice: https://www.grants.gov/search-results-detail/361418\nSo
- urce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. g
- overnment work\; public domain in the United States (17 U.S.C. 105). Unof
- ficial\; always check the official notice.
-URL:https://www.grants.gov/search-results-detail/361418
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:grant-radar-360753@outlaygrants.com
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Closes: Exploratory/Developmental Grants Related to the World Trad
- e Center Health Program (R21)
-DESCRIPTION:Centers for Disease Control and Prevention - ERA | Max: $365\,
- 000\nDeadline: 2026-12-08 23:59 UTC-05:00\nDetails: https://www.grants.go
- v/search-results-detail/360753\nOfficial notice: https://www.grants.gov/s
- earch-results-detail/360753\nSource: Grants.gov (U.S. federal government)
- \, retrieved 2026-12-09. U.S. government work\; public domain in the Unit
- ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://www.grants.gov/search-results-detail/360753
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:grant-radar-364163@outlaygrants.com
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Closes: BJA FY 2026 Postconviction Testing of DNA Evidence
-DESCRIPTION:Bureau of Justice Assistance | Max: $1\,000\,000\nDeadline: 20
- 26-12-08 23:59 UTC-05:00\nDetails: https://www.grants.gov/search-results-
- detail/364163\nOfficial notice: https://www.grants.gov/search-results-det
- ail/364163\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
- -12-09. U.S. government work\; public domain in the United States (17 U.S
- .C. 105). Unofficial\; always check the official notice.
-URL:https://www.grants.gov/search-results-detail/364163
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:grant-radar-364297@outlaygrants.com
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Closes: OJP FY 2026 Special Attorneys Program Round 12
-DESCRIPTION:Bureau of Justice Assistance | Max: $3\,000\,000\nDeadline: 20
- 26-12-08 23:59 UTC-05:00\nDetails: https://www.grants.gov/search-results-
- detail/364297\nOfficial notice: https://www.grants.gov/search-results-det
- ail/364297\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
- -12-09. U.S. government work\; public domain in the United States (17 U.S
- .C. 105). Unofficial\; always check the official notice.
-URL:https://www.grants.gov/search-results-detail/364297
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:grant-radar-362802@outlaygrants.com
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Closes: Research Facilities Act Program
-DESCRIPTION:National Institute of Food and Agriculture | Max: $30\,000\,00
- 0\nDeadline: 2026-12-08 23:59 UTC-05:00\nDetails: https://www.grants.gov/
- search-results-detail/362802\nOfficial notice: https://www.grants.gov/sea
- rch-results-detail/362802\nSource: Grants.gov (U.S. federal government)\,
-  retrieved 2026-12-09. U.S. government work\; public domain in the United
-  States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://www.grants.gov/search-results-detail/362802
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:grant-radar-363880@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Closes: Landmarks of History and Culture and Summer Institutes
@@ -97,21 +20,21 @@ DESCRIPTION:National Endowment for the Humanities | Max: $460\,000\nDeadli
  ne: 2026-12-09 23:59 UTC-05:00\nDetails: https://www.grants.gov/search-re
  sults-detail/363880\nOfficial notice: https://www.grants.gov/search-resul
  ts-detail/363880\nSource: Grants.gov (U.S. federal government)\, retrieve
- d 2026-12-09. U.S. government work\; public domain in the United States (
+ d 2026-12-10. U.S. government work\; public domain in the United States (
  17 U.S.C. 105). Unofficial\; always check the official notice.
 URL:https://www.grants.gov/search-results-detail/363880
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-363752@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Closes: IUSE: Innovation in Two-Year College STEM Education (ITYC)
 DESCRIPTION:U.S. National Science Foundation\nDeadline: 2026-12-09 23:59 U
  TC-05:00\nDetails: https://www.grants.gov/search-results-detail/363752\nO
  fficial notice: https://www.grants.gov/search-results-detail/363752\nSour
- ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. gov
+ ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gov
  ernment work\; public domain in the United States (17 U.S.C. 105). Unoffi
  cial\; always check the official notice.
 URL:https://www.grants.gov/search-results-detail/363752
@@ -119,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364342@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Closes: BJA FY 2026 Bridging Immigration-Related Deficits Experien
@@ -129,14 +52,31 @@ DESCRIPTION:Bureau of Justice Assistance | Max: $129\,858\,216\nDeadline:
  2026-12-09 23:59 UTC-05:00\nDetails: https://www.grants.gov/search-result
  s-detail/364342\nOfficial notice: https://www.grants.gov/search-results-d
  etail/364342\nSource: Grants.gov (U.S. federal government)\, retrieved 20
- 26-12-09. U.S. government work\; public domain in the United States (17 U
+ 26-12-10. U.S. government work\; public domain in the United States (17 U
  .S.C. 105). Unofficial\; always check the official notice.
 URL:https://www.grants.gov/search-results-detail/364342
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:grant-radar-364040@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Closes: OJJDP FY 2026 Expanding Youth Access to Community-Based Tr
+ eatment
+DESCRIPTION:Office of Juvenile Justice Delinquency Prevention  | Max: $650
+ \,000\nDeadline: 2026-12-10 23:59 UTC-05:00\nDetails: https://www.grants.
+ gov/search-results-detail/364040\nOfficial notice: https://www.grants.gov
+ /search-results-detail/364040\nSource: Grants.gov (U.S. federal governmen
+ t)\, retrieved 2026-12-10. U.S. government work\; public domain in the Un
+ ited States (17 U.S.C. 105). Unofficial\; always check the official notic
+ e.
+URL:https://www.grants.gov/search-results-detail/364040
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:grant-radar-362871@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Fiscal Year (FY) 2027 Department of the Navy (DoN) Histori
@@ -145,7 +85,7 @@ SUMMARY:Closes: Fiscal Year (FY) 2027 Department of the Navy (DoN) Histori
 DESCRIPTION:Office of Naval Research | Max: $525\,000\nDeadline: 2026-12-1
  1 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/362871/\nOfficial 
  notice: https://www.grants.gov/search-results-detail/362871\nSource: Gran
- ts.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government 
+ ts.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government 
  work\; public domain in the United States (17 U.S.C. 105). Unofficial\; a
  lways check the official notice.
 URL:https://outlaygrants.com/g/362871/
@@ -153,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364087@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Institute of Education Sciences (IES): National Center for
@@ -162,7 +102,7 @@ SUMMARY:Closes: Institute of Education Sciences (IES): National Center for
 DESCRIPTION:Department of Education | Max: $3\,750\,000\nDeadline: 2026-12
  -11 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364087/\nOfficia
  l notice: https://www.grants.gov/search-results-detail/364087\nSource: Gr
- ants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. governmen
+ ants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. governmen
  t work\; public domain in the United States (17 U.S.C. 105). Unofficial\;
   always check the official notice.
 URL:https://outlaygrants.com/g/364087/
@@ -170,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364086@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Institute of Education Sciences (IES): National Center on 
@@ -179,7 +119,7 @@ SUMMARY:Closes: Institute of Education Sciences (IES): National Center on
 DESCRIPTION:Department of Education | Max: $500\,000\nDeadline: 2026-12-11
   23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364086/\nOfficial n
  otice: https://www.grants.gov/search-results-detail/364086\nSource: Grant
- s.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government w
+ s.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government w
  ork\; public domain in the United States (17 U.S.C. 105). Unofficial\; al
  ways check the official notice.
 URL:https://outlaygrants.com/g/364086/
@@ -187,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-363111@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Teaching Health Center Graduate Medical Education (THCGME)
@@ -196,14 +136,14 @@ DESCRIPTION:Health Resources and Services Administration | Max: $2\,880\,0
  00\nDeadline: 2026-12-11 23:59 UTC-05:00\nDetails: https://outlaygrants.c
  om/g/363111/\nOfficial notice: https://www.grants.gov/search-results-deta
  il/363111\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-
- 12-09. U.S. government work\; public domain in the United States (17 U.S.
+ 12-10. U.S. government work\; public domain in the United States (17 U.S.
  C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/363111/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-363829@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Air Force Fiscal Year 2027 Young Investigator Program (YIP
@@ -211,7 +151,7 @@ SUMMARY:Closes: Air Force Fiscal Year 2027 Young Investigator Program (YIP
 DESCRIPTION:Air Force Office of Scientific Research | Max: $450\,000\nDead
  line: 2026-12-11 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/363
  829/\nOfficial notice: https://www.grants.gov/search-results-detail/36382
- 9\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U
+ 9\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U
  .S. government work\; public domain in the United States (17 U.S.C. 105).
   Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/363829/
@@ -219,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364125@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Southeast New England Program (SNEP) Innovative Restoratio
@@ -227,7 +167,7 @@ SUMMARY:Closes: Southeast New England Program (SNEP) Innovative Restoratio
 DESCRIPTION:Environmental Protection Agency\nDeadline: 2026-12-11 23:59 UT
  C-05:00\nDetails: https://outlaygrants.com/g/364125/\nOfficial notice: ht
  tps://www.grants.gov/search-results-detail/364125\nSource: Grants.gov (U.
- S. federal government)\, retrieved 2026-12-09. U.S. government work\; pub
+ S. federal government)\, retrieved 2026-12-10. U.S. government work\; pub
  lic domain in the United States (17 U.S.C. 105). Unofficial\; always chec
  k the official notice.
 URL:https://outlaygrants.com/g/364125/
@@ -235,7 +175,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-351404@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Boosting Innovative GEOINT - Science & Technology Broad Ag
@@ -243,7 +183,7 @@ SUMMARY:Closes: Boosting Innovative GEOINT - Science & Technology Broad Ag
 DESCRIPTION:National Geospatial-Intelligence Agency \nDeadline: 2026-12-14
   23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/351404/\nOfficial n
  otice: https://www.grants.gov/search-results-detail/351404\nSource: Grant
- s.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government w
+ s.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government w
  ork\; public domain in the United States (17 U.S.C. 105). Unofficial\; al
  ways check the official notice.
 URL:https://outlaygrants.com/g/351404/
@@ -251,7 +191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-359170@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Computational Modeling and Analysis of the Impact of Genom
@@ -259,7 +199,7 @@ SUMMARY:Closes: Computational Modeling and Analysis of the Impact of Genom
 DESCRIPTION:National Institutes of Health | Max: $800\,000\nDeadline: 2026
  -12-14 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/359170/\nOffi
  cial notice: https://www.grants.gov/search-results-detail/359170\nSource:
-  Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. govern
+  Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. govern
  ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
  l\; always check the official notice.
 URL:https://outlaygrants.com/g/359170/
@@ -267,7 +207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-358854@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Systematic Characterization of Genomic Variation to Assess
@@ -276,7 +216,7 @@ SUMMARY:Closes: Systematic Characterization of Genomic Variation to Assess
 DESCRIPTION:National Institutes of Health | Max: $2\,000\,000\nDeadline: 2
  026-12-14 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/358854/\nO
  fficial notice: https://www.grants.gov/search-results-detail/358854\nSour
- ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. gov
+ ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gov
  ernment work\; public domain in the United States (17 U.S.C. 105). Unoffi
  cial\; always check the official notice.
 URL:https://outlaygrants.com/g/358854/
@@ -284,7 +224,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-359277@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Genomic Variant Interactions With Other Variants Or The En
@@ -292,7 +232,7 @@ SUMMARY:Closes: Genomic Variant Interactions With Other Variants Or The En
 DESCRIPTION:National Institutes of Health | Max: $1\,500\,000\nDeadline: 2
  026-12-14 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/359277/\nO
  fficial notice: https://www.grants.gov/search-results-detail/359277\nSour
- ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. gov
+ ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gov
  ernment work\; public domain in the United States (17 U.S.C. 105). Unoffi
  cial\; always check the official notice.
 URL:https://outlaygrants.com/g/359277/
@@ -300,7 +240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-358855@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: IGVF Data and Coordinating Center (U24 Clinical trials Not
@@ -308,7 +248,7 @@ SUMMARY:Closes: IGVF Data and Coordinating Center (U24 Clinical trials Not
 DESCRIPTION:National Institutes of Health | Max: $4\,000\,000\nDeadline: 2
  026-12-14 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/358855/\nO
  fficial notice: https://www.grants.gov/search-results-detail/358855\nSour
- ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. gov
+ ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gov
  ernment work\; public domain in the United States (17 U.S.C. 105). Unoffi
  cial\; always check the official notice.
 URL:https://outlaygrants.com/g/358855/
@@ -316,14 +256,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364253@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: US-Greece & US-UK Artist Exchange\, FY 2027
 DESCRIPTION:National Endowment for the Arts | Max: $1\,000\,000\nDeadline:
   2026-12-14 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364253/\
  nOfficial notice: https://www.grants.gov/search-results-detail/364253\nSo
- urce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. g
+ urce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. g
  overnment work\; public domain in the United States (17 U.S.C. 105). Unof
  ficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364253/
@@ -331,14 +271,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364267@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Research on Complex Generics
 DESCRIPTION:Food and Drug Administration | Max: $2\,500\,000\nDeadline: 20
  26-12-14 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364267/\nOf
  ficial notice: https://www.grants.gov/search-results-detail/364267\nSourc
- e: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. gove
+ e: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gove
  rnment work\; public domain in the United States (17 U.S.C. 105). Unoffic
  ial\; always check the official notice.
 URL:https://outlaygrants.com/g/364267/
@@ -346,14 +286,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-302271@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Statistics
 DESCRIPTION:U.S. National Science Foundation\nDeadline: 2026-12-15 23:59 U
  TC-05:00\nDetails: https://outlaygrants.com/g/302271/\nOfficial notice: h
  ttps://www.grants.gov/search-results-detail/302271\nSource: Grants.gov (U
- .S. federal government)\, retrieved 2026-12-09. U.S. government work\; pu
+ .S. federal government)\, retrieved 2026-12-10. U.S. government work\; pu
  blic domain in the United States (17 U.S.C. 105). Unofficial\; always che
  ck the official notice.
 URL:https://outlaygrants.com/g/302271/
@@ -361,14 +301,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-361480@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Collections Stewardship
 DESCRIPTION:National Endowment for the Humanities | Max: $500\,000\nDeadli
  ne: 2026-12-15 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/36148
  0/\nOfficial notice: https://www.grants.gov/search-results-detail/361480\
- nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S
+ nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S
  . government work\; public domain in the United States (17 U.S.C. 105). U
  nofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/361480/
@@ -376,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-361896@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Arctic Doctoral Dissertation Research Improvement Grants (
@@ -385,7 +325,7 @@ SUMMARY:Closes: Arctic Doctoral Dissertation Research Improvement Grants (
 DESCRIPTION:U.S. National Science Foundation\nDeadline: 2026-12-15 23:59 U
  TC-05:00\nDetails: https://outlaygrants.com/g/361896/\nOfficial notice: h
  ttps://www.grants.gov/search-results-detail/361896\nSource: Grants.gov (U
- .S. federal government)\, retrieved 2026-12-09. U.S. government work\; pu
+ .S. federal government)\, retrieved 2026-12-10. U.S. government work\; pu
  blic domain in the United States (17 U.S.C. 105). Unofficial\; always che
  ck the official notice.
 URL:https://outlaygrants.com/g/361896/
@@ -393,14 +333,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364224@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: BJA FY26 State Criminal Alien Assistance Program (SCAAP)
 DESCRIPTION:Bureau of Justice Assistance | Max: $59\,000\,000\nDeadline: 2
  026-12-15 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364224/\nO
  fficial notice: https://www.grants.gov/search-results-detail/364224\nSour
- ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. gov
+ ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gov
  ernment work\; public domain in the United States (17 U.S.C. 105). Unoffi
  cial\; always check the official notice.
 URL:https://outlaygrants.com/g/364224/
@@ -408,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364348@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: OJJDP FY 2026 Invited to Apply - Regional Children’s Adv
@@ -417,21 +357,21 @@ DESCRIPTION:Office of Juvenile Justice Delinquency Prevention  | Max: $900
  \,000\nDeadline: 2026-12-15 23:59 UTC-05:00\nDetails: https://outlaygrant
  s.com/g/364348/\nOfficial notice: https://www.grants.gov/search-results-d
  etail/364348\nSource: Grants.gov (U.S. federal government)\, retrieved 20
- 26-12-09. U.S. government work\; public domain in the United States (17 U
+ 26-12-10. U.S. government work\; public domain in the United States (17 U
  .S.C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364348/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-362893@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: F26AS00104 State ANS Management Plan 2026
 DESCRIPTION:Fish and Wildlife Service | Max: $150\,000\nDeadline: 2026-12-
  16 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/362893/\nOfficial
   notice: https://www.grants.gov/search-results-detail/362893\nSource: Gra
- nts.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government
+ nts.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government
   work\; public domain in the United States (17 U.S.C. 105). Unofficial\; 
  always check the official notice.
 URL:https://outlaygrants.com/g/362893/
@@ -439,14 +379,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364098@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: Public Humanities Projects
 DESCRIPTION:National Endowment for the Humanities | Max: $2\,000\,000\nDea
  dline: 2026-12-16 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/36
  4098/\nOfficial notice: https://www.grants.gov/search-results-detail/3640
- 98\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. 
+ 98\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. 
  U.S. government work\; public domain in the United States (17 U.S.C. 105)
  . Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364098/
@@ -454,7 +394,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364276@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: Evidence-Informed Practices in the Management of Women’s
@@ -462,7 +402,7 @@ SUMMARY:Closes: Evidence-Informed Practices in the Management of Women’s
 DESCRIPTION:National Institute of Corrections | Max: $125\,000\nDeadline: 
  2026-12-16 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364276/\n
  Official notice: https://www.grants.gov/search-results-detail/364276\nSou
- rce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. go
+ rce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. go
  vernment work\; public domain in the United States (17 U.S.C. 105). Unoff
  icial\; always check the official notice.
 URL:https://outlaygrants.com/g/364276/
@@ -470,7 +410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364352@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: OJJDP FY 2026 Invited to Apply - Children's Advocacy Cente
@@ -479,14 +419,14 @@ DESCRIPTION:Office of Juvenile Justice Delinquency Prevention  | Max: $28\
  ,880\,315\nDeadline: 2026-12-16 23:59 UTC-05:00\nDetails: https://outlayg
  rants.com/g/364352/\nOfficial notice: https://www.grants.gov/search-resul
  ts-detail/364352\nSource: Grants.gov (U.S. federal government)\, retrieve
- d 2026-12-09. U.S. government work\; public domain in the United States (
+ d 2026-12-10. U.S. government work\; public domain in the United States (
  17 U.S.C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364352/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-361526@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Closes: The Genesis Mission: Transforming Science and Energy with 
@@ -494,30 +434,15 @@ SUMMARY:Closes: The Genesis Mission: Transforming Science and Energy with
 DESCRIPTION:Office of Science | Max: $16\,000\,000\nDeadline: 2026-12-17 2
  3:59 UTC-05:00\nDetails: https://outlaygrants.com/g/361526/\nOfficial not
  ice: https://www.grants.gov/search-results-detail/361526\nSource: Grants.
- gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government wor
+ gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government wor
  k\; public domain in the United States (17 U.S.C. 105). Unofficial\; alwa
  ys check the official notice.
 URL:https://outlaygrants.com/g/361526/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:grant-radar-364277@outlaygrants.com
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Closes: Fiscal Years 2025 and 2026 Congestion Relief Program
-DESCRIPTION:DOT Federal Highway Administration  | Max: $100\,000\,000\nDea
- dline: 2026-12-17 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/36
- 4277/\nOfficial notice: https://www.grants.gov/search-results-detail/3642
- 77\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. 
- U.S. government work\; public domain in the United States (17 U.S.C. 105)
- . Unofficial\; always check the official notice.
-URL:https://outlaygrants.com/g/364277/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:grant-radar-364008@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Closes: The Science\, Mathematics and Research for Transformation 
@@ -526,14 +451,29 @@ DESCRIPTION:Dept of the Army -- Materiel Command | Max: $1\,300\,000\,000\
  nDeadline: 2026-12-17 23:59 UTC-05:00\nDetails: https://outlaygrants.com/
  g/364008/\nOfficial notice: https://www.grants.gov/search-results-detail/
  364008\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-
- 09. U.S. government work\; public domain in the United States (17 U.S.C. 
+ 10. U.S. government work\; public domain in the United States (17 U.S.C. 
  105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364008/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:grant-radar-364277@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Closes: Fiscal Years 2025 and 2026 Congestion Relief Program
+DESCRIPTION:DOT Federal Highway Administration  | Max: $100\,000\,000\nDea
+ dline: 2026-12-17 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/36
+ 4277/\nOfficial notice: https://www.grants.gov/search-results-detail/3642
+ 77\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. 
+ U.S. government work\; public domain in the United States (17 U.S.C. 105)
+ . Unofficial\; always check the official notice.
+URL:https://outlaygrants.com/g/364277/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:grant-radar-364288@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: Cooperative Agreement for affiliated Partner with Californ
@@ -541,7 +481,7 @@ SUMMARY:Closes: Cooperative Agreement for affiliated Partner with Californ
 DESCRIPTION:Geological Survey | Max: $480\,000\nDeadline: 2026-12-18 23:59
   UTC-05:00\nDetails: https://outlaygrants.com/g/364288/\nOfficial notice:
   https://www.grants.gov/search-results-detail/364288\nSource: Grants.gov 
- (U.S. federal government)\, retrieved 2026-12-09. U.S. government work\; 
+ (U.S. federal government)\, retrieved 2026-12-10. U.S. government work\; 
  public domain in the United States (17 U.S.C. 105). Unofficial\; always c
  heck the official notice.
 URL:https://outlaygrants.com/g/364288/
@@ -549,14 +489,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364293@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Closes: Facilitator Training for Victim Offender Dialogue
 DESCRIPTION:National Institute of Corrections | Max: $110\,000\nDeadline: 
  2026-12-21 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364293/\n
  Official notice: https://www.grants.gov/search-results-detail/364293\nSou
- rce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. go
+ rce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. go
  vernment work\; public domain in the United States (17 U.S.C. 105). Unoff
  icial\; always check the official notice.
 URL:https://outlaygrants.com/g/364293/
@@ -564,22 +504,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-359782@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Closes: TTO Office Wide (OW) BAA 2025
 DESCRIPTION:DARPA - Tactical Technology Office\nDeadline: 2026-12-22 23:59
   UTC-05:00\nDetails: https://outlaygrants.com/g/359782/\nOfficial notice:
   https://www.grants.gov/search-results-detail/359782\nSource: Grants.gov 
- (U.S. federal government)\, retrieved 2026-12-09. U.S. government work\; 
+ (U.S. federal government)\, retrieved 2026-12-10. U.S. government work\; 
  public domain in the United States (17 U.S.C. 105). Unofficial\; always c
  heck the official notice.
 URL:https://outlaygrants.com/g/359782/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:grant-radar-364097@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Closes: OJP FY 2026 Integrity in American Elections Grant Program
+DESCRIPTION:Bureau of Justice Assistance | Max: $5\,000\,000\nDeadline: 20
+ 26-12-22 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364097/\nOf
+ ficial notice: https://www.grants.gov/search-results-detail/364097\nSourc
+ e: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gove
+ rnment work\; public domain in the United States (17 U.S.C. 105). Unoffic
+ ial\; always check the official notice.
+URL:https://outlaygrants.com/g/364097/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:grant-radar-364194@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Closes: Cooperative Agreement for affiliated Partner with the Cali
@@ -587,7 +542,7 @@ SUMMARY:Closes: Cooperative Agreement for affiliated Partner with the Cali
 DESCRIPTION:Geological Survey | Max: $480\,000\nDeadline: 2026-12-23 23:59
   UTC-05:00\nDetails: https://outlaygrants.com/g/364194/\nOfficial notice:
   https://www.grants.gov/search-results-detail/364194\nSource: Grants.gov 
- (U.S. federal government)\, retrieved 2026-12-09. U.S. government work\; 
+ (U.S. federal government)\, retrieved 2026-12-10. U.S. government work\; 
  public domain in the United States (17 U.S.C. 105). Unofficial\; always c
  heck the official notice.
 URL:https://outlaygrants.com/g/364194/
@@ -595,7 +550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364263@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Closes: Fiscal Year 2026 Great American Digital Corridors (GADC) P
@@ -603,7 +558,7 @@ SUMMARY:Closes: Fiscal Year 2026 Great American Digital Corridors (GADC) P
 DESCRIPTION:DOT Federal Highway Administration  | Max: $20\,000\,000\nDead
  line: 2026-12-28 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364
  263/\nOfficial notice: https://www.grants.gov/search-results-detail/36426
- 3\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U
+ 3\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U
  .S. government work\; public domain in the United States (17 U.S.C. 105).
   Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364263/
@@ -611,7 +566,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364171@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Closes: FY 2027 Crash Causal Factors Program
@@ -619,21 +574,21 @@ DESCRIPTION:DOT-Federal Motor Carrier Safety Administration | Max: $500\,0
  00\nDeadline: 2026-12-28 23:59 UTC-05:00\nDetails: https://outlaygrants.c
  om/g/364171/\nOfficial notice: https://www.grants.gov/search-results-deta
  il/364171\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-
- 12-09. U.S. government work\; public domain in the United States (17 U.S.
+ 12-10. U.S. government work\; public domain in the United States (17 U.S.
  C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364171/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-354620@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Closes: Fiscal Year 2024 Flood Mitigation Assistance Swift Current
 DESCRIPTION:Department of Homeland Security - FEMA\nDeadline: 2026-12-30 2
  3:59 UTC-05:00\nDetails: https://outlaygrants.com/g/354620/\nOfficial not
  ice: https://www.grants.gov/search-results-detail/354620\nSource: Grants.
- gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government wor
+ gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government wor
  k\; public domain in the United States (17 U.S.C. 105). Unofficial\; alwa
  ys check the official notice.
 URL:https://outlaygrants.com/g/354620/
@@ -641,7 +596,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-352741@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Closes: NRL Long Range Broad Agency Announcement (BAA) for Basic a
@@ -649,7 +604,7 @@ SUMMARY:Closes: NRL Long Range Broad Agency Announcement (BAA) for Basic a
 DESCRIPTION:Naval Research Laboratory\nDeadline: 2026-12-30 23:59 UTC-05:0
  0\nDetails: https://outlaygrants.com/g/352741/\nOfficial notice: https://
  www.grants.gov/search-results-detail/352741\nSource: Grants.gov (U.S. fed
- eral government)\, retrieved 2026-12-09. U.S. government work\; public do
+ eral government)\, retrieved 2026-12-10. U.S. government work\; public do
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://outlaygrants.com/g/352741/
@@ -657,14 +612,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364278@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Closes: WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS
 DESCRIPTION:Geological Survey | Max: $608\,550\nDeadline: 2026-12-30 23:59
   UTC-05:00\nDetails: https://outlaygrants.com/g/364278/\nOfficial notice:
   https://www.grants.gov/search-results-detail/364278\nSource: Grants.gov 
- (U.S. federal government)\, retrieved 2026-12-09. U.S. government work\; 
+ (U.S. federal government)\, retrieved 2026-12-10. U.S. government work\; 
  public domain in the United States (17 U.S.C. 105). Unofficial\; always c
  heck the official notice.
 URL:https://outlaygrants.com/g/364278/
@@ -672,7 +627,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-363419@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Closes: Fiscal Year (FY) 2027 Service Area Competition (SAC)
@@ -680,14 +635,14 @@ DESCRIPTION:Health Resources and Services Administration | Max: $19\,182\,
  000\nDeadline: 2026-12-30 23:59 UTC-05:00\nDetails: https://outlaygrants.
  com/g/363419/\nOfficial notice: https://www.grants.gov/search-results-det
  ail/363419\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
- -12-09. U.S. government work\; public domain in the United States (17 U.S
+ -12-10. U.S. government work\; public domain in the United States (17 U.S
  .C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/363419/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-363420@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Closes: Fiscal Year (FY) 2027 Service Area Competition (SAC)
@@ -695,14 +650,14 @@ DESCRIPTION:Health Resources and Services Administration | Max: $22\,024\,
  900\nDeadline: 2026-12-30 23:59 UTC-05:00\nDetails: https://outlaygrants.
  com/g/363420/\nOfficial notice: https://www.grants.gov/search-results-det
  ail/363420\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
- -12-09. U.S. government work\; public domain in the United States (17 U.S
+ -12-10. U.S. government work\; public domain in the United States (17 U.S
  .C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/363420/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364299@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Closes: Fiscal Year (FY) 2027 Service Area Competition (SAC)
@@ -710,14 +665,14 @@ DESCRIPTION:Health Resources and Services Administration | Max: $6\,676\,0
  00\nDeadline: 2026-12-30 23:59 UTC-05:00\nDetails: https://outlaygrants.c
  om/g/364299/\nOfficial notice: https://www.grants.gov/search-results-deta
  il/364299\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-
- 12-09. U.S. government work\; public domain in the United States (17 U.S.
+ 12-10. U.S. government work\; public domain in the United States (17 U.S.
  C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364299/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-361169@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Agriculture and Food Research Initiative Competitive Grant
@@ -725,7 +680,7 @@ SUMMARY:Closes: Agriculture and Food Research Initiative Competitive Grant
 DESCRIPTION:National Institute of Food and Agriculture | Max: $650\,000\nD
  eadline: 2026-12-31 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/
  361169/\nOfficial notice: https://www.grants.gov/search-results-detail/36
- 1169\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-09
+ 1169\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-10
  . U.S. government work\; public domain in the United States (17 U.S.C. 10
  5). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/361169/
@@ -733,7 +688,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-362303@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: F26AS00084 Aquatic Invasive Species Grants to Great Lakes 
@@ -741,7 +696,7 @@ SUMMARY:Closes: F26AS00084 Aquatic Invasive Species Grants to Great Lakes
 DESCRIPTION:Fish and Wildlife Service | Max: $100\,000\nDeadline: 2026-12-
  31 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/362303/\nOfficial
   notice: https://www.grants.gov/search-results-detail/362303\nSource: Gra
- nts.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government
+ nts.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government
   work\; public domain in the United States (17 U.S.C. 105). Unofficial\; 
  always check the official notice.
 URL:https://outlaygrants.com/g/362303/
@@ -749,7 +704,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-362749@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: F26AS00083 Aquatic Invasive Species Grants to Great Lakes 
@@ -757,7 +712,7 @@ SUMMARY:Closes: F26AS00083 Aquatic Invasive Species Grants to Great Lakes
 DESCRIPTION:Fish and Wildlife Service | Max: $600\,000\nDeadline: 2026-12-
  31 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/362749/\nOfficial
   notice: https://www.grants.gov/search-results-detail/362749\nSource: Gra
- nts.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government
+ nts.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government
   work\; public domain in the United States (17 U.S.C. 105). Unofficial\; 
  always check the official notice.
 URL:https://outlaygrants.com/g/362749/
@@ -765,7 +720,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-362029@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Tribal Colleges Research Grants Program
@@ -773,14 +728,14 @@ DESCRIPTION:National Institute of Food and Agriculture | Max: $2\,500\,000
  \nDeadline: 2026-12-31 23:59 UTC-05:00\nDetails: https://outlaygrants.com
  /g/362029/\nOfficial notice: https://www.grants.gov/search-results-detail
  /362029\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12
- -09. U.S. government work\; public domain in the United States (17 U.S.C.
+ -10. U.S. government work\; public domain in the United States (17 U.S.C.
   105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/362029/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-362498@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: F26AS00085 Aquatic Invasive Species Interjurisdictional Gr
@@ -789,7 +744,7 @@ SUMMARY:Closes: F26AS00085 Aquatic Invasive Species Interjurisdictional Gr
 DESCRIPTION:Fish and Wildlife Service | Max: $923\,809\nDeadline: 2026-12-
  31 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/362498/\nOfficial
   notice: https://www.grants.gov/search-results-detail/362498\nSource: Gra
- nts.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government
+ nts.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government
   work\; public domain in the United States (17 U.S.C. 105). Unofficial\; 
  always check the official notice.
 URL:https://outlaygrants.com/g/362498/
@@ -797,7 +752,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-359996@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: ROSES 2025: A.4 Rapid Response and Novel Research in Earth
@@ -805,7 +760,7 @@ SUMMARY:Closes: ROSES 2025: A.4 Rapid Response and Novel Research in Earth
 DESCRIPTION:NASA Headquarters\nDeadline: 2026-12-31 23:59 UTC-05:00\nDetai
  ls: https://outlaygrants.com/g/359996/\nOfficial notice: https://www.gran
  ts.gov/search-results-detail/359996\nSource: Grants.gov (U.S. federal gov
- ernment)\, retrieved 2026-12-09. U.S. government work\; public domain in 
+ ernment)\, retrieved 2026-12-10. U.S. government work\; public domain in 
  the United States (17 U.S.C. 105). Unofficial\; always check the official
   notice.
 URL:https://outlaygrants.com/g/359996/
@@ -813,7 +768,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-360205@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Agriculture and Food Research Initiative Competitive Grant
@@ -822,21 +777,21 @@ DESCRIPTION:National Institute of Food and Agriculture | Max: $10\,000\,00
  0\nDeadline: 2026-12-31 23:59 UTC-05:00\nDetails: https://outlaygrants.co
  m/g/360205/\nOfficial notice: https://www.grants.gov/search-results-detai
  l/360205\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-1
- 2-09. U.S. government work\; public domain in the United States (17 U.S.C
+ 2-10. U.S. government work\; public domain in the United States (17 U.S.C
  . 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/360205/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-363729@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: SEFSC Bluefin Tuna Research Program
 DESCRIPTION:DOC NOAA - ERA Production | Max: $300\,000\nDeadline: 2026-12-
  31 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/363729/\nOfficial
   notice: https://www.grants.gov/search-results-detail/363729\nSource: Gra
- nts.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. government
+ nts.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. government
   work\; public domain in the United States (17 U.S.C. 105). Unofficial\; 
  always check the official notice.
 URL:https://outlaygrants.com/g/363729/
@@ -844,7 +799,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-356605@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: FY25 Long Range Broad Agency Announcement (BAA) for Navy a
@@ -852,7 +807,7 @@ SUMMARY:Closes: FY25 Long Range Broad Agency Announcement (BAA) for Navy a
 DESCRIPTION:Office of Naval Research\nDeadline: 2026-12-31 23:59 UTC-05:00
  \nDetails: https://outlaygrants.com/g/356605/\nOfficial notice: https://w
  ww.grants.gov/search-results-detail/356605\nSource: Grants.gov (U.S. fede
- ral government)\, retrieved 2026-12-09. U.S. government work\; public dom
+ ral government)\, retrieved 2026-12-10. U.S. government work\; public dom
  ain in the United States (17 U.S.C. 105). Unofficial\; always check the o
  fficial notice.
 URL:https://outlaygrants.com/g/356605/
@@ -860,14 +815,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364019@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Technical Assistance and Training Grant Program
 DESCRIPTION:Rural Utilities Service\nDeadline: 2026-12-31 23:59 UTC-05:00\
  nDetails: https://outlaygrants.com/g/364019/\nOfficial notice: https://ww
  w.grants.gov/search-results-detail/364019\nSource: Grants.gov (U.S. feder
- al government)\, retrieved 2026-12-09. U.S. government work\; public doma
+ al government)\, retrieved 2026-12-10. U.S. government work\; public doma
  in in the United States (17 U.S.C. 105). Unofficial\; always check the of
  ficial notice.
 URL:https://outlaygrants.com/g/364019/
@@ -875,14 +830,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364018@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Solid Waste Management Grant Program
 DESCRIPTION:Rural Utilities Service | Max: $1\,000\,000\nDeadline: 2026-12
  -31 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364018/\nOfficia
  l notice: https://www.grants.gov/search-results-detail/364018\nSource: Gr
- ants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. governmen
+ ants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. governmen
  t work\; public domain in the United States (17 U.S.C. 105). Unofficial\;
   always check the official notice.
 URL:https://outlaygrants.com/g/364018/
@@ -890,7 +845,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364187@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Cooperative Agreement for affiliated Partner with Colorado
@@ -898,7 +853,7 @@ SUMMARY:Closes: Cooperative Agreement for affiliated Partner with Colorado
 DESCRIPTION:Geological Survey | Max: $475\,000\nDeadline: 2026-12-31 23:59
   UTC-05:00\nDetails: https://outlaygrants.com/g/364187/\nOfficial notice:
   https://www.grants.gov/search-results-detail/364187\nSource: Grants.gov 
- (U.S. federal government)\, retrieved 2026-12-09. U.S. government work\; 
+ (U.S. federal government)\, retrieved 2026-12-10. U.S. government work\; 
  public domain in the United States (17 U.S.C. 105). Unofficial\; always c
  heck the official notice.
 URL:https://outlaygrants.com/g/364187/
@@ -906,7 +861,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-361080@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Closes: ERDC Broad Agency Announcement
@@ -914,14 +869,14 @@ DESCRIPTION:Engineer Research and Development Center | Max: $999\,999\,999
  \nDeadline: 2027-01-01 23:59 UTC-05:00\nDetails: https://outlaygrants.com
  /g/361080/\nOfficial notice: https://www.grants.gov/search-results-detail
  /361080\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12
- -09. U.S. government work\; public domain in the United States (17 U.S.C.
+ -10. U.S. government work\; public domain in the United States (17 U.S.C.
   105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/361080/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-362827@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Closes: FAIR HOUSING INITIATIVES PROGRAM PRIVATE ENFORCEMENT INITI
@@ -930,14 +885,14 @@ DESCRIPTION:Department of Housing and Urban Development | Max: $1\,500\,00
  0\nDeadline: 2027-01-01 23:59 UTC-05:00\nDetails: https://outlaygrants.co
  m/g/362827/\nOfficial notice: https://www.grants.gov/search-results-detai
  l/362827\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-1
- 2-09. U.S. government work\; public domain in the United States (17 U.S.C
+ 2-10. U.S. government work\; public domain in the United States (17 U.S.C
  . 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/362827/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-362880@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Closes: Fair Housing Initiatives Program - Education and Outreach 
@@ -946,14 +901,14 @@ DESCRIPTION:Department of Housing and Urban Development | Max: $2\,500\,00
  0\nDeadline: 2027-01-01 23:59 UTC-05:00\nDetails: https://outlaygrants.co
  m/g/362880/\nOfficial notice: https://www.grants.gov/search-results-detai
  l/362880\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-1
- 2-09. U.S. government work\; public domain in the United States (17 U.S.C
+ 2-10. U.S. government work\; public domain in the United States (17 U.S.C
  . 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/362880/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364006@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Closes: Dairy Business Innovation Initiatives Program (DBI) Fiscal
@@ -961,7 +916,7 @@ SUMMARY:Closes: Dairy Business Innovation Initiatives Program (DBI) Fiscal
 DESCRIPTION:Agricultural Marketing Service | Max: $3\,450\,000\nDeadline: 
  2027-01-04 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364006/\n
  Official notice: https://www.grants.gov/search-results-detail/364006\nSou
- rce: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. go
+ rce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. go
  vernment work\; public domain in the United States (17 U.S.C. 105). Unoff
  icial\; always check the official notice.
 URL:https://outlaygrants.com/g/364006/
@@ -969,7 +924,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364134@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Closes: Residential Services for Unaccompanied Alien Children
@@ -977,14 +932,14 @@ DESCRIPTION:Administration for Children and Families - ORR | Max: $30\,000
  \,000\nDeadline: 2027-01-04 23:59 UTC-05:00\nDetails: https://outlaygrant
  s.com/g/364134/\nOfficial notice: https://www.grants.gov/search-results-d
  etail/364134\nSource: Grants.gov (U.S. federal government)\, retrieved 20
- 26-12-09. U.S. government work\; public domain in the United States (17 U
+ 26-12-10. U.S. government work\; public domain in the United States (17 U
  .S.C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364134/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364231@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Closes: Cooperative Agreement for affiliated Partner with Gulf Coa
@@ -992,7 +947,7 @@ SUMMARY:Closes: Cooperative Agreement for affiliated Partner with Gulf Coa
 DESCRIPTION:Geological Survey | Max: $459\,000\nDeadline: 2027-01-05 23:59
   UTC-05:00\nDetails: https://outlaygrants.com/g/364231/\nOfficial notice:
   https://www.grants.gov/search-results-detail/364231\nSource: Grants.gov 
- (U.S. federal government)\, retrieved 2026-12-09. U.S. government work\; 
+ (U.S. federal government)\, retrieved 2026-12-10. U.S. government work\; 
  public domain in the United States (17 U.S.C. 105). Unofficial\; always c
  heck the official notice.
 URL:https://outlaygrants.com/g/364231/
@@ -1000,7 +955,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-356163@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Closes: Cooperative Research Agreements Related to the World Trade
@@ -1009,14 +964,14 @@ DESCRIPTION:Centers for Disease Control and Prevention - ERA | Max: $550\,
  000\nDeadline: 2027-01-05 23:59 UTC-05:00\nDetails: https://outlaygrants.
  com/g/356163/\nOfficial notice: https://www.grants.gov/search-results-det
  ail/356163\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
- -12-09. U.S. government work\; public domain in the United States (17 U.S
+ -12-10. U.S. government work\; public domain in the United States (17 U.S
  .C. 105). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/356163/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-361994@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Closes: Resident Opportunity and Self-Sufficiency Service Coordina
@@ -1024,15 +979,15 @@ SUMMARY:Closes: Resident Opportunity and Self-Sufficiency Service Coordina
 DESCRIPTION:Department of Housing and Urban Development | Max: $816\,750\n
  Deadline: 2027-01-05 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g
  /361994/\nOfficial notice: https://www.grants.gov/search-results-detail/3
- 61994\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-0
- 9. U.S. government work\; public domain in the United States (17 U.S.C. 1
+ 61994\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-1
+ 0. U.S. government work\; public domain in the United States (17 U.S.C. 1
  05). Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/361994/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-362846@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Closes: BJA FY 2026 Invited to Apply -Byrne Discretionary Communit
@@ -1040,7 +995,7 @@ SUMMARY:Closes: BJA FY 2026 Invited to Apply -Byrne Discretionary Communit
 DESCRIPTION:Bureau of Justice Assistance | Max: $8\,000\,000\nDeadline: 20
  27-01-05 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/362846/\nOf
  ficial notice: https://www.grants.gov/search-results-detail/362846\nSourc
- e: Grants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. gove
+ e: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gove
  rnment work\; public domain in the United States (17 U.S.C. 105). Unoffic
  ial\; always check the official notice.
 URL:https://outlaygrants.com/g/362846/
@@ -1048,7 +1003,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:grant-radar-364143@outlaygrants.com
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Closes: OVC and OVW FY 2026 Victim Services for Angel Families Pro
@@ -1056,10 +1011,285 @@ SUMMARY:Closes: OVC and OVW FY 2026 Victim Services for Angel Families Pro
 DESCRIPTION:Office for Victims of Crime | Max: $500\,000\nDeadline: 2027-0
  1-06 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364143/\nOffici
  al notice: https://www.grants.gov/search-results-detail/364143\nSource: G
- rants.gov (U.S. federal government)\, retrieved 2026-12-09. U.S. governme
+ rants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. governme
  nt work\; public domain in the United States (17 U.S.C. 105). Unofficial\
  ; always check the official notice.
 URL:https://outlaygrants.com/g/364143/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357021@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Population Approaches to Reducing Alcohol-related Cancer R
+ isk (R01 Clinical Trial Optional)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/357021/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/357021\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/357021/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-356690@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Interventions to expand cancer screening and preventive se
+ rvices to ADVANCE health in populations that experience health disparitie
+ s (R01\, Clinical Trial Required)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/356690/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/356690\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/356690/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-358373@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Intervention Research to Improve Native American Health (R
+ 34 Clinical Trial Optional)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/358373/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/358373\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/358373/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-358375@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Intervention Research to Improve Native American Health (R
+ 01 Clinical Trial Optional)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/358375/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/358375\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/358375/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357136@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Developing novel theory and methods for understanding the 
+ genetic architecture of complex human traits (R21 Clinical Trial Not Allo
+ wed)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/357136/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/357136\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/357136/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357376@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Prevention and Intervention Approaches for Fetal Alcohol S
+ pectrum Disorders (R34 Clinical Trial Optional)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/357376/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/357376\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/357376/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357202@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Mechanisms that Impact Cancer Risk with Use of Incretin Mi
+ metics (R01 Clinical Trial Optional)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/357202/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/357202\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/357202/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357524@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Accelerating Solutions to Improve Access and Quality of Em
+ pirically-Supported Practices for Youth Mental Health (R01 Clinical Trial
+  Optional)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/357524/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/357524\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/357524/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357074@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Cancer Prevention and Control Clinical Trials Grant Progra
+ m (R01 Clinical Trial Required)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/357074/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/357074\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/357074/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357075@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: National Cancer Institute's Investigator-Initiated Early P
+ hase Clinical Trials for Cancer Treatment and Diagnosis (R01 Clinical Tri
+ al Required)
+DESCRIPTION:National Institutes of Health | Max: $499\,999\nDeadline: 2027
+ -01-07 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/357075/\nOffi
+ cial notice: https://www.grants.gov/search-results-detail/357075\nSource:
+  Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. govern
+ ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
+ l\; always check the official notice.
+URL:https://outlaygrants.com/g/357075/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357203@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Mechanisms that Impact Cancer Risk with Use of Incretin Mi
+ metics (R21 Clinical Trial Not Allowed)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-01-07 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/357203/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/357203\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-10. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/357203/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-354081@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Academic Research Enhancement Award (AREA) for Undergradua
+ te-Focused Institutions (R15 Clinical Trial Required)
+DESCRIPTION:National Institutes of Health | Max: $375\,000\nDeadline: 2027
+ -01-07 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/354081/\nOffi
+ cial notice: https://www.grants.gov/search-results-detail/354081\nSource:
+  Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. govern
+ ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
+ l\; always check the official notice.
+URL:https://outlaygrants.com/g/354081/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357018@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Academic-Industrial Partnerships (AIP) to Translate and Va
+ lidate In Vivo Imaging Systems (R01 Clinical Trial Optional)
+DESCRIPTION:National Institutes of Health | Max: $500\,000\nDeadline: 2027
+ -01-07 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/357018/\nOffi
+ cial notice: https://www.grants.gov/search-results-detail/357018\nSource:
+  Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. govern
+ ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
+ l\; always check the official notice.
+URL:https://outlaygrants.com/g/357018/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-357273@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Personal Health Informatics for Delivering Actionable Insi
+ ghts to Individuals (R01 Clinical Trial Optional)
+DESCRIPTION:National Institutes of Health | Max: $250\,000\nDeadline: 2027
+ -01-07 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/357273/\nOffi
+ cial notice: https://www.grants.gov/search-results-detail/357273\nSource:
+  Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. govern
+ ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
+ l\; always check the official notice.
+URL:https://outlaygrants.com/g/357273/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-364328@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: OJP FY 2026 Invited to Apply Kayla Hamilton Grant Program
+DESCRIPTION:Office for Victims of Crime | Max: $200\,000\nDeadline: 2027-0
+ 1-07 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364328/\nOffici
+ al notice: https://www.grants.gov/search-results-detail/364328\nSource: G
+ rants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. governme
+ nt work\; public domain in the United States (17 U.S.C. 105). Unofficial\
+ ; always check the official notice.
+URL:https://outlaygrants.com/g/364328/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-364301@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Food for Peace International Food Relief Partnership Shelf
+ -Stable Food Commodity Production\, Packaging\, and Stockpiling
+DESCRIPTION:Foreign Agricultural Service | Max: $14\,000\,000\nDeadline: 2
+ 027-01-07 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364301/\nO
+ fficial notice: https://www.grants.gov/search-results-detail/364301\nSour
+ ce: Grants.gov (U.S. federal government)\, retrieved 2026-12-10. U.S. gov
+ ernment work\; public domain in the United States (17 U.S.C. 105). Unoffi
+ cial\; always check the official notice.
+URL:https://outlaygrants.com/g/364301/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-364340@outlaygrants.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Data Driven Approaches to Crime and Traffic Safety (“DDA
+ CTS”) 2.0
+DESCRIPTION:National Highway Traffic Safety Administration | Max: $2\,000\
+ ,000\nDeadline: 2027-01-07 23:59 UTC-05:00\nDetails: https://outlaygrants
+ .com/g/364340/\nOfficial notice: https://www.grants.gov/search-results-de
+ tail/364340\nSource: Grants.gov (U.S. federal government)\, retrieved 202
+ 6-12-10. U.S. government work\; public domain in the United States (17 U.
+ S.C. 105). Unofficial\; always check the official notice.
+URL:https://outlaygrants.com/g/364340/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
