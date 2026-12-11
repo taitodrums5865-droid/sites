@@ -8,7 +8,7 @@ X-WR-CALNAME:締め切りが近い研究開発・実証の補助金・助
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
 UID:a0WfQ000003qLZhUAM@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:締め切り: 「ポスト５Ｇ情報通信システム基盤強
@@ -23,7 +23,7 @@ URL:https://aobaworks.com/hojokin/s/a0WfQ000003qLZhUAM/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WfQ000003pvCDUAY@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:締め切り: 令和８年度２次公募 情報処理・サービ
@@ -37,8 +37,36 @@ DESCRIPTION:締め切り 2026年12月16日 23:59\n地域 全国\n上限額
 URL:https://aobaworks.com/hojokin/s/a0WfQ000003pvCDUAY/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WfQ000003l4EXUAY@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:締め切り: 令和８年度先端医療機器アクセラレー
+ ションプロジェクト補助事業（継続）
+DESCRIPTION:締め切り 2026年12月17日 17:00\n地域 東京都\n上限
+ 額 10\,000万円\nhttps://aobaworks.com/hojokin/s/a0WfQ000003l4EXUAY/\n
+ 出典:Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助
+ 金・助成金検索が編集・加工。申請の前に公式ページ
+ で確かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WfQ000003l4EXUAY/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WfQ000003l0m2UAA@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:締め切り: 令和８年度先端医療機器アクセラレー
+ ションプロジェクト補助事業（新規）
+DESCRIPTION:締め切り 2026年12月17日 17:00\n地域 東京都\n上限
+ 額 10\,000万円\nhttps://aobaworks.com/hojokin/s/a0WfQ000003l0m2UAA/\n
+ 出典:Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助
+ 金・助成金検索が編集・加工。申請の前に公式ページ
+ で確かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WfQ000003l0m2UAA/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDYC7MAP@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:締め切り: 【令和８年度】ＰＣＢ汚染変圧器高効
@@ -52,7 +80,7 @@ URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYC7MAP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDddWMAT@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:締め切り: 【山形県】令和8年度山形県再生可能エ
@@ -66,7 +94,7 @@ URL:https://aobaworks.com/hojokin/s/a0WJ200000CDddWMAT/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WfQ000004CX4LUAW@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:締め切り: 「競争的な水素サプライチェーン構築
@@ -81,8 +109,24 @@ DESCRIPTION:締め切り 2027年1月7日 12:00\n地域 全国\n上限額
 URL:https://aobaworks.com/hojokin/s/a0WfQ000004CX4LUAW/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WfQ0000046M0LUAU@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:締め切り: 「ポスト5G情報通信システム基盤強化研
+ 究開発事業（社会課題解決に向けた量子コンピュータ
+ 次世代機開発・実証の加速）」（g12-3：ミドルウェア）
+ の追加公募
+DESCRIPTION:締め切り 2027年1月12日 12:00\n地域 全国\n上限額 
+ 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a0
+ WfQ0000046M0LUAU/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/)
+ の情報を補助金・助成金検索が編集・加工。申請の前
+ に公式ページで確かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WfQ0000046M0LUAU/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WfQ000004LT4jUAG@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:締め切り: 「ポスト5G情報通信システム基盤強化研
@@ -98,7 +142,7 @@ URL:https://aobaworks.com/hojokin/s/a0WfQ000004LT4jUAG/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDXRpMAP@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:締め切り: 令和７年度（補正）　商用車等の電動
@@ -112,7 +156,7 @@ URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXRpMAP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDMQvMAP@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:締め切り: 令和８年度フィンテック企業等に対す
@@ -126,8 +170,22 @@ DESCRIPTION:締め切り 2027年1月30日 00:00\n地域 東京都\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDMQvMAP/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WfQ000004PHPxUAO@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:締め切り: 【応募事業者】令和８年度 プラスチッ
+ ク等資源循環システム構築実証事業　＜四次公募＞
+DESCRIPTION:締め切り 2027年2月8日 16:00\n地域 全国\n上限額 
+ 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a0
+ WfQ000004PHPxUAO/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/)
+ の情報を補助金・助成金検索が編集・加工。申請の前
+ に公式ページで確かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WfQ000004PHPxUAO/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDYvXMAX@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:締め切り: 多摩市ふるさと納税を活用した資金調
@@ -141,7 +199,7 @@ URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYvXMAX/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYCrMAP@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:締め切り: 【内閣府】地方創生に資する利子補給
@@ -155,7 +213,7 @@ URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYCrMAP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0W2x000003QZLqEAO@aobaworks.com
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:締め切り: 電波遮へい対策事業（トンネル）

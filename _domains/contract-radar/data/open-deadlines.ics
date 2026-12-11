@@ -11,57 +11,6 @@ X-WR-CALDESC:Deadlines from SAM.gov Contract Opportunities (U.S. General S
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:contract-radar-e88bd7f988ea4a1a860afa06ae7c220a@setasidebrief.com
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Closes: Protestant Religious Education Coordinator - Whiteman AFB\
- , MO
-DESCRIPTION:DEPT OF THE AIR FORCE\nDeadline: 2026-12-11 10:10 UTC-06:00\nD
- etails: https://setasidebrief.com/o/e88bd7f988ea4a1a860afa06ae7c220a/\nOf
- ficial notice: https://sam.gov/opp/e88bd7f988ea4a1a860afa06ae7c220a/view\
- nSource: SAM.gov Contract Opportunities (U.S. General Services Administra
- tion)\, retrieved 2026-12-12. U.S. government work\; public domain in the
-  United States (17 U.S.C. 105). Unofficial\; always check the official no
- tice.
-URL:https://setasidebrief.com/o/e88bd7f988ea4a1a860afa06ae7c220a/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-80d78b0796ae47aa9b4813eaa410160b@setasidebrief.com
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Closes: Protestant Religious Education Coordinator - Whiteman AFB\
- , MO
-DESCRIPTION:DEPT OF THE AIR FORCE\nDeadline: 2026-12-11 10:10 UTC-06:00\nD
- etails: https://setasidebrief.com/o/80d78b0796ae47aa9b4813eaa410160b/\nOf
- ficial notice: https://sam.gov/opp/80d78b0796ae47aa9b4813eaa410160b/view\
- nSource: SAM.gov Contract Opportunities (U.S. General Services Administra
- tion)\, retrieved 2026-12-12. U.S. government work\; public domain in the
-  United States (17 U.S.C. 105). Unofficial\; always check the official no
- tice.
-URL:https://setasidebrief.com/o/80d78b0796ae47aa9b4813eaa410160b/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-bf6a907db5a349ddb194a77e4612d5f7@setasidebrief.com
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Closes: Protestant Religious Education Coordinator - Whiteman AFB\
- , MO
-DESCRIPTION:DEPT OF THE AIR FORCE\nDeadline: 2026-12-11 10:10 UTC-06:00\nD
- etails: https://setasidebrief.com/o/bf6a907db5a349ddb194a77e4612d5f7/\nOf
- ficial notice: https://sam.gov/opp/bf6a907db5a349ddb194a77e4612d5f7/view\
- nSource: SAM.gov Contract Opportunities (U.S. General Services Administra
- tion)\, retrieved 2026-12-12. U.S. government work\; public domain in the
-  United States (17 U.S.C. 105). Unofficial\; always check the official no
- tice.
-URL:https://setasidebrief.com/o/bf6a907db5a349ddb194a77e4612d5f7/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:contract-radar-bdee908b02e949f19d82d781b0a05509@setasidebrief.com
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
