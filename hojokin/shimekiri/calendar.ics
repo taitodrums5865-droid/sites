@@ -460,6 +460,20 @@ DESCRIPTION:締め切り 2026年12月25日 23:59\n地域 全国\n上限額
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDderMAD/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WJ200000CDXjxMAH@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:締め切り: 【福井県】令和８年度 Ｖ２Ｈ充放電設
+ 備設置支援事業補助金
+DESCRIPTION:締め切り 2026年12月25日 23:59\n地域 福井県\n上限
+ 額 10万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDXjxMAH/\n出典:
+ Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXjxMAH/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDYUlMAP@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -500,20 +514,6 @@ DESCRIPTION:締め切り 2026年12月25日 23:59\n地域 福井県\n上限
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXjyMAH/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDXjxMAH@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:締め切り: 【福井県】令和８年度 Ｖ２Ｈ充放電設
- 備設置支援事業補助金
-DESCRIPTION:締め切り 2026年12月25日 23:59\n地域 福井県\n上限
- 額 10万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDXjxMAH/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXjxMAH/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WfQ000004W0x3UAC@aobaworks.com
@@ -585,19 +585,6 @@ DESCRIPTION:締め切り 2026年12月28日 17:00\n地域 福岡県\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDbPLMA1/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDY6KMAX@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:締め切り: 【倉敷市】実証実験サポート事業
-DESCRIPTION:締め切り 2026年12月28日 17:15\n地域 全国\n上限額 
- 50万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDY6KMAX/\n出典:Jグ
- ランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・助成
- 金検索が編集・加工。申請の前に公式ページで確かめ
- てください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY6KMAX/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDYTvMAP@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -610,6 +597,19 @@ DESCRIPTION:締め切り 2026年12月28日 17:15\n地域 福岡県\n上限
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYTvMAP/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDY6KMAX@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:締め切り: 【倉敷市】実証実験サポート事業
+DESCRIPTION:締め切り 2026年12月28日 17:15\n地域 全国\n上限額 
+ 50万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDY6KMAX/\n出典:Jグ
+ ランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・助成
+ 金検索が編集・加工。申請の前に公式ページで確かめ
+ てください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY6KMAX/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDbpCMAT@aobaworks.com
@@ -810,6 +810,20 @@ DESCRIPTION:締め切り 2027年1月12日 12:00\n地域 全国\n上限額
 URL:https://aobaworks.com/hojokin/s/a0WfQ0000046M0LUAU/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WJ200000CDe4iMAD@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:締め切り: 令和8年度 中小企業の外国人従業員に対
+ する研修等支援助成金（一般コース）
+DESCRIPTION:締め切り 2027年1月14日 23:59\n地域 東京都\n上限
+ 額 25万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDe4iMAD/\n出典:
+ Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDe4iMAD/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDe4nMAD@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270114
@@ -851,20 +865,6 @@ DESCRIPTION:締め切り 2027年1月14日 23:59\n地域 東京都\n上限
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDK7OMAX/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDe4iMAD@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:締め切り: 令和8年度 中小企業の外国人従業員に対
- する研修等支援助成金（一般コース）
-DESCRIPTION:締め切り 2027年1月14日 23:59\n地域 東京都\n上限
- 額 25万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDe4iMAD/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDe4iMAD/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDWZ9MAP@aobaworks.com
@@ -966,19 +966,6 @@ DESCRIPTION:締め切り 2027年1月29日 16:30\n地域 宮崎県\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDVn9MAH/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDYSPMA5@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:締め切り: 令和８年度子育て【宅配ボックス】
-DESCRIPTION:締め切り 2027年1月29日 17:00\n地域 全国\n上限額 
- 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a0
- WJ200000CDYSPMA5/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/)
- の情報を補助金・助成金検索が編集・加工。申請の前
- に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYSPMA5/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDXRpMAP@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270129
@@ -991,6 +978,19 @@ DESCRIPTION:締め切り 2027年1月29日 17:00\n地域 全国\n上限額 1
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXRpMAP/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDYSPMA5@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:締め切り: 令和８年度子育て【宅配ボックス】
+DESCRIPTION:締め切り 2027年1月29日 17:00\n地域 全国\n上限額 
+ 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a0
+ WJ200000CDYSPMA5/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/)
+ の情報を補助金・助成金検索が編集・加工。申請の前
+ に公式ページで確かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYSPMA5/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0W5h00000ZuemGEAR@aobaworks.com
@@ -1180,6 +1180,20 @@ DESCRIPTION:締め切り 2027年1月31日 23:59\n地域 愛知県\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYW6MAP/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WJ200000CDYW7MAP@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:締め切り: 岡崎ものづくり支援補助金（新製品共
+ 創事業）
+DESCRIPTION:締め切り 2027年1月31日 23:59\n地域 愛知県\n上限
+ 額 30万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYW7MAP/\n出典:
+ Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYW7MAP/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDYW2MAP@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -1219,20 +1233,6 @@ DESCRIPTION:締め切り 2027年1月31日 23:59\n地域 東京都\n上限
  jp/)の情報を補助金・助成金検索が編集・加工。申請の
  前に公式ページで確かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDdNtMAL/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDYW7MAP@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:締め切り: 岡崎ものづくり支援補助金（新製品共
- 創事業）
-DESCRIPTION:締め切り 2027年1月31日 23:59\n地域 愛知県\n上限
- 額 30万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYW7MAP/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYW7MAP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WfQ000004HZ0fUAG@aobaworks.com
@@ -1362,19 +1362,6 @@ DESCRIPTION:締め切り 2027年2月26日 17:00\n地域 千葉県\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDddUMAT/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDYSFMA5@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:締め切り: 令和８年度子育て【改修型】
-DESCRIPTION:締め切り 2027年2月26日 17:00\n地域 全国\n上限額 
- 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a0
- WJ200000CDYSFMA5/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/)
- の情報を補助金・助成金検索が編集・加工。申請の前
- に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYSFMA5/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDY5VMAX@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270226
@@ -1387,6 +1374,19 @@ DESCRIPTION:締め切り 2027年2月26日 17:00\n地域 東京都\n上限
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY5VMAX/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDYSFMA5@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:締め切り: 令和８年度子育て【改修型】
+DESCRIPTION:締め切り 2027年2月26日 17:00\n地域 全国\n上限額 
+ 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a0
+ WJ200000CDYSFMA5/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/)
+ の情報を補助金・助成金検索が編集・加工。申請の前
+ に公式ページで確かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYSFMA5/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDbyyMAD@aobaworks.com
@@ -2142,6 +2142,20 @@ DESCRIPTION:締め切り 2027年3月31日 17:15\n地域 奈良県\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDbz0MAD/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WJ200000CDY7yMAH@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 休廃止鉱山鉱害防止等工事費補助金（
+ 令和７年度補正）【東北支部】
+DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
+ 12\,381万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDY7yMAH/\n出典
+ :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY7yMAH/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDY89MAH@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -2154,6 +2168,20 @@ DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY89MAH/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDY9BMAX@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 休廃止鉱山鉱害防止等工事費補助金（
+ 令和７年度補正）【九州監督部】
+DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
+ 12\,381万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDY9BMAX/\n出典
+ :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY9BMAX/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYuIMAX@aobaworks.com
@@ -2198,6 +2226,20 @@ DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 2
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYuhMAH/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WJ200000CDYucMAH@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 休廃止鉱山鉱害防止等工事費補助金（
+ 令和８年度当初）【近畿支部】
+DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 2
+ 21\,284万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYucMAH/\n出典
+ :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYucMAH/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDYumMAH@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -2224,20 +2266,6 @@ DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 2
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYurMAH/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDY7yMAH@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 休廃止鉱山鉱害防止等工事費補助金（
- 令和７年度補正）【東北支部】
-DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
- 12\,381万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDY7yMAH/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY7yMAH/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDY7tMAH@aobaworks.com
@@ -2296,20 +2324,6 @@ DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY91MAH/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDY9BMAX@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 休廃止鉱山鉱害防止等工事費補助金（
- 令和７年度補正）【九州監督部】
-DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
- 12\,381万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDY9BMAX/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY9BMAX/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDY96MAH@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -2336,20 +2350,6 @@ DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 2
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYuSMAX/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDYucMAH@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 休廃止鉱山鉱害防止等工事費補助金（
- 令和８年度当初）【近畿支部】
-DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 2
- 21\,284万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYucMAH/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYucMAH/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYuXMAX@aobaworks.com
@@ -2379,6 +2379,20 @@ DESCRIPTION:締め切り 2027年3月31日 23:45\n地域 埼玉県\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXqMMAX/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WJ200000CDY1GMAX@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 【長野県茅野市】中小企業振興補助金
+ （商業関係）
+DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 長野県\n上限
+ 額 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/
+ s/a0WJ200000CDY1GMAX/\n出典:Jグランツ(https://www.jgrants-portal.go.
+ jp/)の情報を補助金・助成金検索が編集・加工。申請の
+ 前に公式ページで確かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY1GMAX/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDY1fMAH@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -2391,6 +2405,35 @@ DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 長野県\n上限
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY1fMAH/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDacWMAT@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 令和８年度原子力発電施設等の周辺地
+ 域における大規模開発地区への企業立地促進事業費補
+ 助金
+DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 青森県\n上限
+ 額 5\,500万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDacWMAT/\n出
+ 典:Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金
+ ・助成金検索が編集・加工。申請の前に公式ページで
+ 確かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDacWMAT/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDYSKMA5@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 廃止石油坑井封鎖事業費補助金（令和8
+ 年度：関東東北産業保安監督部）
+DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 全国\n上限額 1
+ 3\,328万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYSKMA5/\n出典:
+ Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYSKMA5/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDXjzMAH@aobaworks.com
@@ -2432,6 +2475,19 @@ DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 愛知県\n上限
  jp/)の情報を補助金・助成金検索が編集・加工。申請の
  前に公式ページで確かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYVzMAP/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDYW0MAP@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 岡崎市創業資金保証料補助金
+DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 愛知県\n上限
+ 額 20万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYW0MAP/\n出典:
+ Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYW0MAP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYW1MAP@aobaworks.com
@@ -2545,49 +2601,6 @@ DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 三重県\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYsSMAX/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDY1GMAX@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 【長野県茅野市】中小企業振興補助金
- （商業関係）
-DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 長野県\n上限
- 額 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/
- s/a0WJ200000CDY1GMAX/\n出典:Jグランツ(https://www.jgrants-portal.go.
- jp/)の情報を補助金・助成金検索が編集・加工。申請の
- 前に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY1GMAX/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDacWMAT@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 令和８年度原子力発電施設等の周辺地
- 域における大規模開発地区への企業立地促進事業費補
- 助金
-DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 青森県\n上限
- 額 5\,500万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDacWMAT/\n出
- 典:Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金
- ・助成金検索が編集・加工。申請の前に公式ページで
- 確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDacWMAT/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDYSKMA5@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 廃止石油坑井封鎖事業費補助金（令和8
- 年度：関東東北産業保安監督部）
-DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 全国\n上限額 1
- 3\,328万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYSKMA5/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYSKMA5/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDY1uMAH@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -2600,19 +2613,6 @@ DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 長野県\n上限
  jp/)の情報を補助金・助成金検索が編集・加工。申請の
  前に公式ページで確かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY1uMAH/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDYW0MAP@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 岡崎市創業資金保証料補助金
-DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 愛知県\n上限
- 額 20万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYW0MAP/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYW0MAP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYW4MAP@aobaworks.com
@@ -2991,20 +2991,6 @@ DESCRIPTION:締め切り 2029年2月15日 00:00\n地域 東京都\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ2000008Av8bMAC/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDYk9MAH@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20290331
-DTEND;VALUE=DATE:20290401
-SUMMARY:締め切り: 令和8年度【3年目申請用】ES（社員満足
- 度）向上による若手人材確保・定着事業助成金
-DESCRIPTION:締め切り 2029年3月31日 23:59\n地域 東京都\n上限
- 額 300万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYk9MAH/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYk9MAH/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDY24MAH@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20290331
@@ -3017,6 +3003,20 @@ DESCRIPTION:締め切り 2029年3月31日 23:59\n地域 長野県\n上限
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY24MAH/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDYk9MAH@aobaworks.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20290331
+DTEND;VALUE=DATE:20290401
+SUMMARY:締め切り: 令和8年度【3年目申請用】ES（社員満足
+ 度）向上による若手人材確保・定着事業助成金
+DESCRIPTION:締め切り 2029年3月31日 23:59\n地域 東京都\n上限
+ 額 300万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDYk9MAH/\n出典
+ :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYk9MAH/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYCsMAP@aobaworks.com

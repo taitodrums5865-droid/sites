@@ -77,34 +77,6 @@ DESCRIPTION:締め切り 2027年1月14日 23:59\n地域 東京都\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDK7OMAX/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDe4iMAD@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:締め切り: 令和8年度 中小企業の外国人従業員に対
- する研修等支援助成金（一般コース）
-DESCRIPTION:締め切り 2027年1月14日 23:59\n地域 東京都\n上限
- 額 25万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDe4iMAD/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDe4iMAD/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDXRpMAP@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:締め切り: 令和７年度（補正）　商用車等の電動
- 化促進事業（建設機械）
-DESCRIPTION:締め切り 2027年1月29日 17:00\n地域 全国\n上限額 1
- 43\,100万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDXRpMAP/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXRpMAP/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WfQ000004PHPxUAO@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270208

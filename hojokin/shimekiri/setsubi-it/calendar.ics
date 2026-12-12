@@ -134,20 +134,6 @@ DESCRIPTION:締め切り 2026年12月25日 23:59\n地域 福井県\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXjyMAH/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDXjxMAH@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:締め切り: 【福井県】令和８年度 Ｖ２Ｈ充放電設
- 備設置支援事業補助金
-DESCRIPTION:締め切り 2026年12月25日 23:59\n地域 福井県\n上限
- 額 10万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDXjxMAH/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXjxMAH/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDVkeMAH@aobaworks.com
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -257,20 +243,6 @@ DESCRIPTION:締め切り 2027年1月28日 17:00\n地域 全国\n上限額
  の情報を補助金・助成金検索が編集・加工。申請の前
  に公式ページで確かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYq2MAH/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDXRpMAP@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:締め切り: 令和７年度（補正）　商用車等の電動
- 化促進事業（建設機械）
-DESCRIPTION:締め切り 2027年1月29日 17:00\n地域 全国\n上限額 1
- 43\,100万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDXRpMAP/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXRpMAP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDdPBMA1@aobaworks.com
@@ -524,33 +496,6 @@ DESCRIPTION:締め切り 2027年3月31日 17:00\n地域 東京都\n上限
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYefMAH/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WfQ000004CHdtUAG@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 四日市市中小企業脱炭素経営支援事業
- 費補助金
-DESCRIPTION:締め切り 2027年3月31日 17:15\n地域 三重県\n上限
- 額 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/
- s/a0WfQ000004CHdtUAG/\n出典:Jグランツ(https://www.jgrants-portal.go.
- jp/)の情報を補助金・助成金検索が編集・加工。申請の
- 前に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WfQ000004CHdtUAG/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ200000CDXqMMAX@aobaworks.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 深谷市起業家支援事業補助金
-DESCRIPTION:締め切り 2027年3月31日 23:45\n地域 埼玉県\n上限
- 額 20万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDXqMMAX/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXqMMAX/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ20000087jeOMAQ@aobaworks.com
