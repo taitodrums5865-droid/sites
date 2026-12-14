@@ -11,164 +11,6 @@ X-WR-CALDESC:Deadlines from Find a Tender and Contracts Finder (UK governm
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:uk-tenders-fts-0689e7@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: Staff and Student Occupational Health Services
-DESCRIPTION:University of Portsmouth Higher Education Corporation | Max: 
- £2\,100\,000\nDeadline: 2026-12-14 17:00 UTC\nDetails: https://standstil
- l.uk/o/fts-0689e7/\nOfficial notice: https://www.find-tender.service.gov.
- uk/Notice/114709-2026\nSource: Find a Tender and Contracts Finder (UK gov
- ernment)\, retrieved 2026-12-15. Contains public sector information licen
- sed under the Open Government Licence v3.0. Unofficial\; always check the
-  official notice.
-URL:https://standstill.uk/o/fts-0689e7/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-cf-64bf6636-302f-44a2-b874-2afc0087cba0@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: EKFB JV - Plastic Recycling of Materials from Site
-DESCRIPTION:Eiffage Kier JV HS2 Main Civils Works\, Lots C2 & C3\nDeadline
- : 2026-12-14 17:00 UTC\nDetails: https://standstill.uk/o/cf-64bf6636-302f
- -44a2-b874-2afc0087cba0/\nOfficial notice: https://www.contractsfinder.se
- rvice.gov.uk/Notice/3fea91e5-633f-46cc-a903-6f4c1eadfe57\nSource: Find a 
- Tender and Contracts Finder (UK government)\, retrieved 2026-12-15. Conta
- ins public sector information licensed under the Open Government Licence 
- v3.0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/cf-64bf6636-302f-44a2-b874-2afc0087cba0/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-068d78@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: Provision of Customer Information Solution (CIS) Software\
- , Support & Maintenance
-DESCRIPTION:NORTHERN TRAINS LIMITED | Max: £75\,000\,000\nDeadline: 2026-
- 12-14 17:00 UTC\nDetails: https://standstill.uk/o/fts-068d78/\nOfficial n
- otice: https://www.find-tender.service.gov.uk/Notice/108707-2026\nSource:
-  Find a Tender and Contracts Finder (UK government)\, retrieved 2026-12-1
- 5. Contains public sector information licensed under the Open Government 
- Licence v3.0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-068d78/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07bb42@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: Life and Disability Insurance Services for the BE Paris
-DESCRIPTION:Foreign\, Commonwealth and Development Office | Max: £499\,50
- 0\nDeadline: 2026-12-14 17:00 UTC\nDetails: https://standstill.uk/o/fts-0
- 7bb42/\nOfficial notice: https://www.find-tender.service.gov.uk/Notice/10
- 7850-2026\nSource: Find a Tender and Contracts Finder (UK government)\, r
- etrieved 2026-12-15. Contains public sector information licensed under th
- e Open Government Licence v3.0. Unofficial\; always check the official no
- tice.
-URL:https://standstill.uk/o/fts-07bb42/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-06e1ae@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: Site Cabins and Welfare Services
-DESCRIPTION:VICO HOMES LIMITED | Max: £900\,000\nDeadline: 2026-12-14 17:
- 00 UTC\nDetails: https://standstill.uk/o/fts-06e1ae/\nOfficial notice: ht
- tps://www.find-tender.service.gov.uk/Notice/107793-2026\nSource: Find a T
- ender and Contracts Finder (UK government)\, retrieved 2026-12-15. Contai
- ns public sector information licensed under the Open Government Licence v
- 3.0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-06e1ae/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07bad0@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: ET194 - Minor Building Works\, Joinery and Redecoration Se
- rvices
-DESCRIPTION:Liverpool School of Tropical Medicine | Max: £300\,000\nDeadl
- ine: 2026-12-14 17:00 UTC\nDetails: https://standstill.uk/o/fts-07bad0/\n
- Official notice: https://www.find-tender.service.gov.uk/Notice/107673-202
- 6\nSource: Find a Tender and Contracts Finder (UK government)\, retrieved
-  2026-12-15. Contains public sector information licensed under the Open G
- overnment Licence v3.0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-07bad0/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-06d952@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: Managed Network Services
-DESCRIPTION:Royal Borough of Greenwich | Max: £16\,000\,000\nDeadline: 20
- 26-12-14 17:00 UTC\nDetails: https://standstill.uk/o/fts-06d952/\nOfficia
- l notice: https://www.find-tender.service.gov.uk/Notice/107747-2026\nSour
- ce: Find a Tender and Contracts Finder (UK government)\, retrieved 2026-1
- 2-15. Contains public sector information licensed under the Open Governme
- nt Licence v3.0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-06d952/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07bafd@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: Community Health Improvement and Lifestyle Service
-DESCRIPTION:NHS Coventry and Warwickshire Integrated Care Board | Max: £3
- \,750\,888\nDeadline: 2026-12-14 17:00 UTC\nDetails: https://standstill.u
- k/o/fts-07bafd/\nOfficial notice: https://www.find-tender.service.gov.uk/
- Notice/112479-2026\nSource: Find a Tender and Contracts Finder (UK govern
- ment)\, retrieved 2026-12-15. Contains public sector information licensed
-  under the Open Government Licence v3.0. Unofficial\; always check the of
- ficial notice.
-URL:https://standstill.uk/o/fts-07bafd/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-06b247@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: Pre Front Door Integrated Urgent Care Services
-DESCRIPTION:NHS Coventry and Warwickshire Integrated Care Board | Max: £2
- 03\,957\,880\nDeadline: 2026-12-14 17:00 UTC\nDetails: https://standstill
- .uk/o/fts-06b247/\nOfficial notice: https://www.find-tender.service.gov.u
- k/Notice/096823-2026\nSource: Find a Tender and Contracts Finder (UK gove
- rnment)\, retrieved 2026-12-15. Contains public sector information licens
- ed under the Open Government Licence v3.0. Unofficial\; always check the 
- official notice.
-URL:https://standstill.uk/o/fts-06b247/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07be87@standstill.uk
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Closes: Going Global for Local Impact: Entrepreneurship and Innova
- tion Outcomes of UK-Qualified Graduates in India
-DESCRIPTION:British Council | Max: £42\,800\nDeadline: 2026-12-14 17:30 U
- TC\nDetails: https://standstill.uk/o/fts-07be87/\nOfficial notice: https:
- //www.find-tender.service.gov.uk/Notice/109255-2026\nSource: Find a Tende
- r and Contracts Finder (UK government)\, retrieved 2026-12-15. Contains p
- ublic sector information licensed under the Open Government Licence v3.0.
-  Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-07be87/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:uk-tenders-fts-07c744@standstill.uk
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -15796,6 +15638,53 @@ DESCRIPTION:City of Bradford Metropolitan District Council | Max: £1\,000
  r the Open Government Licence v3.0. Unofficial\; always check the officia
  l notice.
 URL:https://standstill.uk/o/fts-07c794/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-tenders-fts-07cff9@standstill.uk
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Closes: RBGKEW844-035 Electronic Key Management System for Royal B
+ otanic Gardens Kew and Wakehurst
+DESCRIPTION:Board of Trustees of the Royal Botanic Gardens Kew | Max: £31
+ 6\,000\nDeadline: 2027-01-13 17:00 UTC\nDetails: https://standstill.uk/o/
+ fts-07cff9/\nOfficial notice: https://www.find-tender.service.gov.uk/Noti
+ ce/117346-2026\nSource: Find a Tender and Contracts Finder (UK government
+ )\, retrieved 2026-12-15. Contains public sector information licensed und
+ er the Open Government Licence v3.0. Unofficial\; always check the offici
+ al notice.
+URL:https://standstill.uk/o/fts-07cff9/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-tenders-fts-07ce79@standstill.uk
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Closes: Parent-Infant Relationship (PIR) Peer Support Service
+DESCRIPTION:Cornwall Council | Max: £260\,000\nDeadline: 2027-01-13 17:00
+  UTC\nDetails: https://standstill.uk/o/fts-07ce79/\nOfficial notice: http
+ s://www.find-tender.service.gov.uk/Notice/116628-2026\nSource: Find a Ten
+ der and Contracts Finder (UK government)\, retrieved 2026-12-15. Contains
+  public sector information licensed under the Open Government Licence v3.
+ 0. Unofficial\; always check the official notice.
+URL:https://standstill.uk/o/fts-07ce79/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-tenders-fts-07c418@standstill.uk
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Closes: Lift Servicing and Maintenance Services (North)
+DESCRIPTION:Southern Housing | Max: £11\,660\,000\nDeadline: 2027-01-13 1
+ 7:00 UTC\nDetails: https://standstill.uk/o/fts-07c418/\nOfficial notice: 
+ https://www.find-tender.service.gov.uk/Notice/114894-2026\nSource: Find a
+  Tender and Contracts Finder (UK government)\, retrieved 2026-12-15. Cont
+ ains public sector information licensed under the Open Government Licence
+  v3.0. Unofficial\; always check the official notice.
+URL:https://standstill.uk/o/fts-07c418/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

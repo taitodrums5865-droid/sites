@@ -2018,22 +2018,6 @@ URL:https://outlaygrants.com/g/361606/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:grant-radar-363159@outlaygrants.com
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-SUMMARY:Closes: AIDS Drug Assistance Program (ADAP) Emergency Relief Funds
-  (ERF)
-DESCRIPTION:Health Resources and Services Administration | Max: $10\,000\,
- 000\nDeadline: 2027-01-25 23:59 UTC-05:00\nDetails: https://outlaygrants.
- com/g/363159/\nOfficial notice: https://www.grants.gov/search-results-det
- ail/363159\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
- -12-15. U.S. government work\; public domain in the United States (17 U.S
- .C. 105). Unofficial\; always check the official notice.
-URL:https://outlaygrants.com/g/363159/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:grant-radar-364263@outlaygrants.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270125
@@ -2047,6 +2031,22 @@ DESCRIPTION:DOT Federal Highway Administration  | Max: $20\,000\,000\nDead
  .S. government work\; public domain in the United States (17 U.S.C. 105).
   Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364263/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-363159@outlaygrants.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Closes: AIDS Drug Assistance Program (ADAP) Emergency Relief Funds
+  (ERF)
+DESCRIPTION:Health Resources and Services Administration | Max: $10\,000\,
+ 000\nDeadline: 2027-01-25 23:59 UTC-05:00\nDetails: https://outlaygrants.
+ com/g/363159/\nOfficial notice: https://www.grants.gov/search-results-det
+ ail/363159\nSource: Grants.gov (U.S. federal government)\, retrieved 2026
+ -12-15. U.S. government work\; public domain in the United States (17 U.S
+ .C. 105). Unofficial\; always check the official notice.
+URL:https://outlaygrants.com/g/363159/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2917,23 +2917,6 @@ URL:https://outlaygrants.com/g/351889/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:grant-radar-363160@outlaygrants.com
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Closes: HIV Care Grant Program - Part B States/Territories Formula
-  and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Progra
- m Supplemental Awards
-DESCRIPTION:Health Resources and Services Administration\nDeadline: 2027-0
- 2-08 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/363160/\nOffici
- al notice: https://www.grants.gov/search-results-detail/363160\nSource: G
- rants.gov (U.S. federal government)\, retrieved 2026-12-15. U.S. governme
- nt work\; public domain in the United States (17 U.S.C. 105). Unofficial\
- ; always check the official notice.
-URL:https://outlaygrants.com/g/363160/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:grant-radar-363275@outlaygrants.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -2948,6 +2931,23 @@ DESCRIPTION:Health Resources and Services Administration\nDeadline: 2027-0
  nt work\; public domain in the United States (17 U.S.C. 105). Unofficial\
  ; always check the official notice.
 URL:https://outlaygrants.com/g/363275/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-363160@outlaygrants.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Closes: HIV Care Grant Program - Part B States/Territories Formula
+  and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Progra
+ m Supplemental Awards
+DESCRIPTION:Health Resources and Services Administration\nDeadline: 2027-0
+ 2-08 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/363160/\nOffici
+ al notice: https://www.grants.gov/search-results-detail/363160\nSource: G
+ rants.gov (U.S. federal government)\, retrieved 2026-12-15. U.S. governme
+ nt work\; public domain in the United States (17 U.S.C. 105). Unofficial\
+ ; always check the official notice.
+URL:https://outlaygrants.com/g/363160/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3124,6 +3124,57 @@ DESCRIPTION:National Institutes of Health\nDeadline: 2027-02-10 23:59 UTC-
  c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
  the official notice.
 URL:https://outlaygrants.com/g/358827/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-358940@outlaygrants.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Closes: Limited Competition for the Continuation of the National C
+ onsortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Researc
+ h Project Sites (U01 Clinical Trials Optional)
+DESCRIPTION:National Institutes of Health\nDeadline: 2027-02-10 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/358940/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/358940\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-15. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/358940/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-358941@outlaygrants.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Closes: Single Source for the Continuation of the National Consort
+ ium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrativ
+ e Resource (U24 Clinical Trials Optional)
+DESCRIPTION:National Institutes of Health | Max: $350\,000\nDeadline: 2027
+ -02-10 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/358941/\nOffi
+ cial notice: https://www.grants.gov/search-results-detail/358941\nSource:
+  Grants.gov (U.S. federal government)\, retrieved 2026-12-15. U.S. govern
+ ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
+ l\; always check the official notice.
+URL:https://outlaygrants.com/g/358941/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-358942@outlaygrants.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Closes: Single Source for the Continuation of the National Consort
+ ium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Data Analysis
+  Resource (U24 Clinical Trials Optional)
+DESCRIPTION:National Institutes of Health | Max: $600\,000\nDeadline: 2027
+ -02-10 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/358942/\nOffi
+ cial notice: https://www.grants.gov/search-results-detail/358942\nSource:
+  Grants.gov (U.S. federal government)\, retrieved 2026-12-15. U.S. govern
+ ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
+ l\; always check the official notice.
+URL:https://outlaygrants.com/g/358942/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3401,23 +3452,6 @@ URL:https://outlaygrants.com/g/364280/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:grant-radar-364165@outlaygrants.com
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-SUMMARY:Closes: AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostru
- ctures: AI-Driven Discovery\, Quantum Geometry\, and Energy-Efficient Inf
- ormation Technologies 2027-2030
-DESCRIPTION:Air Force Office of Scientific Research | Max: $450\,000\nDead
- line: 2027-02-19 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364
- 165/\nOfficial notice: https://www.grants.gov/search-results-detail/36416
- 5\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-15. U
- .S. government work\; public domain in the United States (17 U.S.C. 105).
-  Unofficial\; always check the official notice.
-URL:https://outlaygrants.com/g/364165/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:grant-radar-361452@outlaygrants.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -3480,6 +3514,23 @@ DESCRIPTION:National Institutes of Health | Max: $600\,000\nDeadline: 2027
  ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
  l\; always check the official notice.
 URL:https://outlaygrants.com/g/361284/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-364165@outlaygrants.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Closes: AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostru
+ ctures: AI-Driven Discovery\, Quantum Geometry\, and Energy-Efficient Inf
+ ormation Technologies 2027-2030
+DESCRIPTION:Air Force Office of Scientific Research | Max: $450\,000\nDead
+ line: 2027-02-19 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/364
+ 165/\nOfficial notice: https://www.grants.gov/search-results-detail/36416
+ 5\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-15. U
+ .S. government work\; public domain in the United States (17 U.S.C. 105).
+  Unofficial\; always check the official notice.
+URL:https://outlaygrants.com/g/364165/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10390,6 +10441,22 @@ DESCRIPTION:National Institutes of Health | Max: $400\,000\nDeadline: 2029
  ment work\; public domain in the United States (17 U.S.C. 105). Unofficia
  l\; always check the official notice.
 URL:https://outlaygrants.com/g/361426/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-361439@outlaygrants.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20290925
+DTEND;VALUE=DATE:20290926
+SUMMARY:Closes: Cancer Center Support Grants (CCSGs) for NCI-designated Ca
+ ncer Centers (P30 Clinical Trial Optional)
+DESCRIPTION:National Institutes of Health\nDeadline: 2029-09-25 23:59 UTC-
+ 05:00\nDetails: https://outlaygrants.com/g/361439/\nOfficial notice: http
+ s://www.grants.gov/search-results-detail/361439\nSource: Grants.gov (U.S.
+  federal government)\, retrieved 2026-12-15. U.S. government work\; publi
+ c domain in the United States (17 U.S.C. 105). Unofficial\; always check 
+ the official notice.
+URL:https://outlaygrants.com/g/361439/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -287,21 +287,6 @@ DESCRIPTION:締め切り 2027年5月31日 23:59\n地域 東京都\n上限
 URL:https://aobaworks.com/hojokin/s/a0W2x000005iqyXEAQ/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WfQ000003vH2PUAU@aobaworks.com
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20280331
-DTEND;VALUE=DATE:20280401
-SUMMARY:締め切り: 中東情勢による原材料価格高騰に伴う
- 経営基盤安定化緊急対策事業【変更承認申請/変更届/中
- 止申請/実績報告】
-DESCRIPTION:締め切り 2028年3月31日 23:59\n地域 東京都\n上限
- 額 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/
- s/a0WfQ000003vH2PUAU/\n出典:Jグランツ(https://www.jgrants-portal.go.
- jp/)の情報を補助金・助成金検索が編集・加工。申請の
- 前に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WfQ000003vH2PUAU/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0W5h00000GMgXBEA1@aobaworks.com
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20310121

@@ -2895,20 +2895,6 @@ DESCRIPTION:締め切り 2028年3月31日 23:59\n地域 東京都\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDeYjMAL/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDOrTMAX@aobaworks.com
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20280331
-DTEND;VALUE=DATE:20280401
-SUMMARY:締め切り: 東京都中小企業障害者雇用スタート支
- 援奨励金
-DESCRIPTION:締め切り 2028年3月31日 23:59\n地域 東京都\n上限
- 額 120万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDOrTMAX/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDOrTMAX/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WfQ000003vH2PUAU@aobaworks.com
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20280331
@@ -2922,6 +2908,20 @@ DESCRIPTION:締め切り 2028年3月31日 23:59\n地域 東京都\n上限
  jp/)の情報を補助金・助成金検索が編集・加工。申請の
  前に公式ページで確かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WfQ000003vH2PUAU/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ200000CDOrTMAX@aobaworks.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280331
+DTEND;VALUE=DATE:20280401
+SUMMARY:締め切り: 東京都中小企業障害者雇用スタート支
+ 援奨励金
+DESCRIPTION:締め切り 2028年3月31日 23:59\n地域 東京都\n上限
+ 額 120万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDOrTMAX/\n出典
+ :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDOrTMAX/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0W5h00000UaiqSEAR@aobaworks.com
