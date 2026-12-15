@@ -7,37 +7,8 @@ X-WR-CALNAME:締め切りが近い災害(自然災害・感染症など)の
  補助金・助成金(補助金・助成金検索)
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:a0WfQ000003tCA5UAM@aobaworks.com
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:締め切り: ⼩規模事業者持続化補助⾦＜⼀般型 災
- 害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】
-DESCRIPTION:締め切り 2026年12月15日 17:00\n地域 熊本県\n上限
- 額 200万円\nhttps://aobaworks.com/hojokin/s/a0WfQ000003tCA5UAM/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WfQ000003tCA5UAM/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WfQ000003iibVUAQ@aobaworks.com
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:締め切り: 小規模事業者持続化補助金＜一般型 災
- 害支援枠（令和８年熊本地震）＞２次公募【商工会議
- 所地区】
-DESCRIPTION:締め切り 2026年12月15日 17:00\n地域 熊本県\n上限
- 額 200万円\nhttps://aobaworks.com/hojokin/s/a0WfQ000003iibVUAQ/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WfQ000003iibVUAQ/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDYC7MAP@aobaworks.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:締め切り: 【令和８年度】ＰＣＢ汚染変圧器高効
@@ -51,7 +22,7 @@ URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYC7MAP/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDVn4MAH@aobaworks.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:締め切り: 【畜産事業者向け】都城市農業資材等
@@ -65,7 +36,7 @@ URL:https://aobaworks.com/hojokin/s/a0WJ200000CDVn4MAH/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDVn9MAH@aobaworks.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:締め切り: 【農産園芸課向け】都城市農業資材等
@@ -79,7 +50,7 @@ URL:https://aobaworks.com/hojokin/s/a0WJ200000CDVn9MAH/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WfQ000004PHPxUAO@aobaworks.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:締め切り: 【応募事業者】令和８年度 プラスチッ
@@ -93,7 +64,7 @@ URL:https://aobaworks.com/hojokin/s/a0WfQ000004PHPxUAO/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDc0YMAT@aobaworks.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:締め切り: 令和８年度都市ガス分野の災害対応・
@@ -106,22 +77,8 @@ DESCRIPTION:締め切り 2027年2月26日 23:59\n地域 全国\n上限額 1
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDc0YMAT/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDXORMA5@aobaworks.com
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 地上基幹放送ネットワーク整備等事業
- （令和７年度補正予算及び令和８年度当初予算）
-DESCRIPTION:締め切り 2027年3月31日 17:00\n地域 全国\n上限額 
- 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a0
- WJ200000CDXORMA5/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/)
- の情報を補助金・助成金検索が編集・加工。申請の前
- に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXORMA5/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0W2x000003QZLqEAO@aobaworks.com
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:締め切り: 電波遮へい対策事業（トンネル）
