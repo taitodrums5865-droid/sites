@@ -105,21 +105,6 @@ DESCRIPTION:締め切り 2026年12月28日 23:45\n地域 東京都\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYUQMA5/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WfQ000004HcxpUAC@aobaworks.com
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:締め切り: 令和７年度補正グローバルサウス未来
- 志向型共創等事業費補助金（大型実証 非ＡＳＥＡＮ加
- 盟国：二次公募）
-DESCRIPTION:締め切り 2027年1月22日 12:00\n地域 全国\n上限額 4
- 00\,000万円\nhttps://aobaworks.com/hojokin/s/a0WfQ000004HcxpUAC/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WfQ000004HcxpUAC/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WfQ000004XbmTUAS@aobaworks.com
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270122

@@ -369,21 +369,6 @@ URL:https://outlaygrants.com/g/360205/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:grant-radar-363729@outlaygrants.com
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Closes: SEFSC Bluefin Tuna Research Program
-DESCRIPTION:DOC NOAA - ERA Production | Max: $300\,000\nDeadline: 2026-12-
- 31 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/363729/\nOfficial
-  notice: https://www.grants.gov/search-results-detail/363729\nSource: Gra
- nts.gov (U.S. federal government)\, retrieved 2026-12-17. U.S. government
-  work\; public domain in the United States (17 U.S.C. 105). Unofficial\; 
- always check the official notice.
-URL:https://outlaygrants.com/g/363729/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:grant-radar-359996@outlaygrants.com
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -1186,6 +1171,21 @@ DESCRIPTION:DARPA - Defense Sciences Office\nDeadline: 2027-01-13 23:59 UT
  lic domain in the United States (17 U.S.C. 105). Unofficial\; always chec
  k the official notice.
 URL:https://outlaygrants.com/g/364129/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-363729@outlaygrants.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Closes: SEFSC Bluefin Tuna Research Program
+DESCRIPTION:DOC NOAA - ERA Production | Max: $300\,000\nDeadline: 2027-01-
+ 13 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g/363729/\nOfficial
+  notice: https://www.grants.gov/search-results-detail/363729\nSource: Gra
+ nts.gov (U.S. federal government)\, retrieved 2026-12-17. U.S. government
+  work\; public domain in the United States (17 U.S.C. 105). Unofficial\; 
+ always check the official notice.
+URL:https://outlaygrants.com/g/363729/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
