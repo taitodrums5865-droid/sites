@@ -21,6 +21,7 @@ Guides are researched from official sources, cite them, and are reviewed regular
 - Updated once a day from the official public data. Unofficial; always confirm details on the official notice before applying or bidding.
 
 ## Guides
+- [EIC Pathfinder Eligibility: 6 Pass/Fail Checks for 2027](https://callwindowgrants.com/eic-pathfinder-eligibility-6-pass-fail-checks-for-2027/): EIC Pathfinder eligibility in 6 pass/fail checks: the 3-entity, 3-country rule, which countries count, PIC timing, lump sum costs and 2027 Stage 1 rules.
 - [EIC Pathfinder Deadline 2027: Open vs Challenges Cut-Offs](https://callwindowgrants.com/eic-pathfinder-deadline-2027-open-vs-challenges-cut-offs/): EIC Pathfinder deadline guide: 2026 Open and Challenges cut-offs, the new 2027 two-stage dates, the 17:00 Brussels rule and how to verify on the Portal.
 - [EIC Pathfinder Challenges: Pick One in 5 Steps for 2027](https://callwindowgrants.com/eic-pathfinder-challenges-pick-one-in-5-steps-for-2027/): EIC Pathfinder Challenges compared with Pathfinder Open: 2026 call data, the 2027 cut-off, eligibility and a 5-step way to pick the right challenge.
 - [EU Grants for Small Business: 6 Checks Before You Apply](https://callwindowgrants.com/eu-grants-for-small-business-6-checks-before-you-apply/): EU grants for small business: which calls an SME can apply to directly (EIC, Horizon, LIFE, Digital Europe), which go via national bodies, and 6 checks.
