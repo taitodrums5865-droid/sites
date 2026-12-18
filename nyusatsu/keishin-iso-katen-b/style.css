@@ -1,0 +1,79 @@
+:root{--paper:#F6F7F4;--ink:#1B1F24;--sub:#5A626B;--rule:#CDD2D7;--blue:#23599A;--blue-l:#E8EEF6;--warn:#8A5A00}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.85 "Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;font-feature-settings:"palt" 0}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.site{background:#fff;border-bottom:1px solid var(--rule)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:700;color:var(--ink);text-decoration:none}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:56px;padding-top:28px;padding-bottom:80px}
+.main{max-width:700px}
+.crumbs{font-size:14px;color:var(--sub)}
+h1{font-size:34px;line-height:1.4;margin:.4em 0 .3em;font-weight:700;letter-spacing:.01em}
+h2{font-size:24px;line-height:1.5;margin:2.4em 0 .6em;padding-top:.6em;border-top:2px solid var(--ink)}
+h3{font-size:19px;margin:1.8em 0 .4em}
+p{margin:0 0 1.1em}
+.meta{font-size:14px;color:var(--sub)}
+.photo{margin:20px 0 18px}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:1600/896;object-fit:cover;background:#dfe3e6}
+.photo figcaption{font-size:12px;color:var(--sub);margin-top:6px}
+.pr-note{font-size:14px;color:var(--sub)}
+.lead{font-size:20px;font-weight:600;line-height:1.75}
+
+/* 主役: 自分の会社の点数(通知書の行の見た目) */
+.calc{background:#fff;border:1px solid var(--rule);border-top:6px solid var(--blue);padding:24px 28px 28px;margin:28px 0 32px}
+.calc h2{border:0;margin:0 0 .2em;padding:0;font-size:24px}
+.calc-sub{font-size:15px;color:var(--sub)}
+fieldset{border:0;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+legend{font-size:14px;font-weight:700;margin-bottom:8px}
+fieldset label,.scope{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px;border:1px solid var(--rule);background:var(--paper);cursor:pointer;font-size:17px}
+fieldset label:has(input:checked){border-color:var(--blue);background:var(--blue-l)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--blue);margin:0}
+.scope{margin-top:10px;font-size:15px;background:#fff}
+.sheet{margin-top:20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0 6px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:4px 0}
+.row .k{font-size:15px;color:var(--sub)}
+.row .v{font-size:16px;font-variant-numeric:tabular-nums}
+.row b{font-size:34px;line-height:1.2;font-weight:700;margin-right:2px}
+.bar{height:10px;background:var(--blue-l);margin:4px 0 10px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--blue);transform-origin:left}
+.msg{font-size:15px;margin:8px 0 6px;min-height:1.85em}
+.msg.warn{color:var(--warn);font-weight:700}
+.fine{font-size:13px;line-height:1.7;color:var(--sub)}
+.pr-box{margin-top:22px;padding:18px 20px;background:var(--blue-l)}
+.pr-label{font-size:13px;font-weight:700;margin-bottom:.4em}
+.pr-box p{font-size:15px;line-height:1.75}
+.pr-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none;font-size:16px}
+.pr-btn:hover{background:#1A4780}
+
+.tbl{overflow-x:auto;margin:0 0 1.2em}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.6;background:#fff}
+th,td{border-bottom:1px solid var(--rule);padding:10px 12px;text-align:left;vertical-align:top}
+thead th{border-bottom:2px solid var(--ink);font-size:14px}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+ol,ul{padding-left:1.4em;margin:0 0 1.2em}
+li{margin:.2em 0}
+.steps li{padding-left:.2em;margin:.5em 0}
+.side{position:relative}
+.toc{position:sticky;top:24px;border-top:2px solid var(--blue);padding-top:12px}
+.toc-h{font-size:14px;font-weight:700;margin-bottom:.4em}
+.toc ul{list-style:none;padding:0;margin:0}
+.toc li{margin:0;font-size:15px;line-height:1.5;padding:6px 0}
+.toc li::before{content:"— ";color:var(--sub)}
+
+@media (max-width:860px){
+  body{font-size:17px}
+  .grid{grid-template-columns:1fr;gap:0;padding-top:16px}
+  .side{display:none}
+  h1{font-size:26px}
+  h2{font-size:21px}
+  .lead{font-size:18px}
+  .calc{padding:20px 16px 22px;margin-inline:-8px}
+  fieldset label{flex:1 1 100%}
+  .row b{font-size:30px}
+  table{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
