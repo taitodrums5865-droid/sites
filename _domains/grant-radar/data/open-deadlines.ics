@@ -1421,6 +1421,22 @@ URL:https://outlaygrants.com/g/364409/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:grant-radar-364455@outlaygrants.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Closes: EARLY STAGE INNOVATIONS SMALLSAT TECHNOLOGY PARTNERSHIPS (
+ ESI26-STP)
+DESCRIPTION:NASA Headquarters | Max: $750\,000\nDeadline: 2027-01-19 23:59
+  UTC-05:00\nDetails: https://outlaygrants.com/g/364455/\nOfficial notice:
+  https://www.grants.gov/search-results-detail/364455\nSource: Grants.gov 
+ (U.S. federal government)\, retrieved 2026-12-19. U.S. government work\; 
+ public domain in the United States (17 U.S.C. 105). Unofficial\; always c
+ heck the official notice.
+URL:https://outlaygrants.com/g/364455/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:grant-radar-358004@outlaygrants.com
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -2282,6 +2298,22 @@ DESCRIPTION:Office of Postsecondary Education  | Max: $10\,000\,000\nDeadl
  S. government work\; public domain in the United States (17 U.S.C. 105). 
  Unofficial\; always check the official notice.
 URL:https://outlaygrants.com/g/364426/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grant-radar-364431@outlaygrants.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Closes: 2028 Summer Olympics and Paralympics (2028 Olympic Games) 
+ Games Grant Program
+DESCRIPTION:Department of Homeland Security - FEMA | Max: $900\,000\,000\n
+ Deadline: 2027-02-01 23:59 UTC-05:00\nDetails: https://outlaygrants.com/g
+ /364431/\nOfficial notice: https://www.grants.gov/search-results-detail/3
+ 64431\nSource: Grants.gov (U.S. federal government)\, retrieved 2026-12-1
+ 9. U.S. government work\; public domain in the United States (17 U.S.C. 1
+ 05). Unofficial\; always check the official notice.
+URL:https://outlaygrants.com/g/364431/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4386,22 +4418,6 @@ DESCRIPTION:U.S. National Science Foundation | Max: $2\,000\,000\nDeadline
  government work\; public domain in the United States (17 U.S.C. 105). Uno
  fficial\; always check the official notice.
 URL:https://outlaygrants.com/g/353413/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:grant-radar-358036@outlaygrants.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
-SUMMARY:Closes: Findable Accessible Interoperable Reusable Open Science (F
- AIROS)
-DESCRIPTION:U.S. National Science Foundation\nDeadline: 2027-04-14 23:59 U
- TC-05:00\nDetails: https://outlaygrants.com/g/358036/\nOfficial notice: h
- ttps://www.grants.gov/search-results-detail/358036\nSource: Grants.gov (U
- .S. federal government)\, retrieved 2026-12-19. U.S. government work\; pu
- blic domain in the United States (17 U.S.C. 105). Unofficial\; always che
- ck the official notice.
-URL:https://outlaygrants.com/g/358036/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
