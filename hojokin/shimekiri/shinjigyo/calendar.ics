@@ -500,18 +500,4 @@ DESCRIPTION:締め切り 2032年3月7日 23:59\n地域 全国\n上限額 50
  めてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ2000000qhOQMAY/
 END:VEVENT
-BEGIN:VEVENT
-UID:a0W2x000007Cos5EAC@aobaworks.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20321231
-DTEND;VALUE=DATE:20330101
-SUMMARY:締め切り: ［第六回以降］事業再構築補助金（共
- 同申請者）
-DESCRIPTION:締め切り 2032年12月31日 23:59\n地域 全国\n上限額 
- 15\,000万円\nhttps://aobaworks.com/hojokin/s/a0W2x000007Cos5EAC/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0W2x000007Cos5EAC/
-END:VEVENT
 END:VCALENDAR

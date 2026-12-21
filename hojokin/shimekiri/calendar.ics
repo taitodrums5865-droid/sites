@@ -2061,6 +2061,20 @@ DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY89MAH/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0WJ200000CDY8DMAX@aobaworks.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 休廃止鉱山鉱害防止等工事費補助金（
+ 令和７年度補正）【中部監督部】
+DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
+ 12\,381万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDY8DMAX/\n出典
+ :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY8DMAX/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0WJ200000CDY9BMAX@aobaworks.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -2201,20 +2215,6 @@ DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY88MAH/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDY8DMAX@aobaworks.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 休廃止鉱山鉱害防止等工事費補助金（
- 令和７年度補正）【中部監督部】
-DESCRIPTION:締め切り 2027年3月31日 18:00\n地域 全国\n上限額 1
- 12\,381万円\nhttps://aobaworks.com/hojokin/s/a0WJ200000CDY8DMAX/\n出典
- :Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDY8DMAX/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDY91MAH@aobaworks.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -2268,6 +2268,21 @@ DESCRIPTION:締め切り 2027年3月31日 23:45\n地域 埼玉県\n上限
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDXqMMAX/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0WJ20000087jeOMAQ@aobaworks.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:締め切り: 令和６年度こどもDX推進に向けた医療機
+ 関等におけるマイナンバーカード利活用推進事業補助
+ 金
+DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 東京都\n上限
+ 額 14万円\nhttps://aobaworks.com/hojokin/s/a0WJ20000087jeOMAQ/\n出典:
+ Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
+ 助成金検索が編集・加工。申請の前に公式ページで確
+ かめてください。
+URL:https://aobaworks.com/hojokin/s/a0WJ20000087jeOMAQ/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDY1GMAX@aobaworks.com
@@ -2434,21 +2449,6 @@ DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 全国\n上限額
  の情報を補助金・助成金検索が編集・加工。申請の前
  に公式ページで確かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDOsKMAX/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ20000087jeOMAQ@aobaworks.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:締め切り: 令和６年度こどもDX推進に向けた医療機
- 関等におけるマイナンバーカード利活用推進事業補助
- 金
-DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 東京都\n上限
- 額 14万円\nhttps://aobaworks.com/hojokin/s/a0WJ20000087jeOMAQ/\n出典:
- Jグランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・
- 助成金検索が編集・加工。申請の前に公式ページで確
- かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ20000087jeOMAQ/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYSUMA5@aobaworks.com

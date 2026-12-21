@@ -11,167 +11,6 @@ X-WR-CALDESC:Deadlines from Find a Tender and Contracts Finder (UK governm
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:uk-tenders-fts-07ce54@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: The object of the contract is to plant a new woodland area
-  of Battlehill Wood.
-DESCRIPTION:Aberdeenshire Council | Max: £60\,000\nDeadline: 2026-12-21 1
- 6:30 UTC\nDetails: https://standstill.uk/o/fts-07ce54/\nOfficial notice: 
- https://www.find-tender.service.gov.uk/Notice/116563-2026\nSource: Find a
-  Tender and Contracts Finder (UK government)\, retrieved 2026-12-22. Cont
- ains public sector information licensed under the Open Government Licence
-  v3.0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-07ce54/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-cf-ef935363-5221-4cc2-a288-c68d472c7b6d@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: Manchester International Airport Phase 2 - Precast Concret
- e Riser Units
-DESCRIPTION:Kier Transportation - CP7 NWC | Max: £500\,000\nDeadline: 202
- 6-12-21 17:00 UTC\nDetails: https://standstill.uk/o/cf-ef935363-5221-4cc2
- -a288-c68d472c7b6d/\nOfficial notice: https://www.contractsfinder.service
- .gov.uk/Notice/adc17140-5ca7-4d45-99e3-0cfc563422cb\nSource: Find a Tende
- r and Contracts Finder (UK government)\, retrieved 2026-12-22. Contains p
- ublic sector information licensed under the Open Government Licence v3.0.
-  Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/cf-ef935363-5221-4cc2-a288-c68d472c7b6d/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07ca00@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: Asset Strategy & Policy Consultancy Services
-DESCRIPTION:Medway Council | Max: £30\,000\nDeadline: 2026-12-21 17:00 UT
- C\nDetails: https://standstill.uk/o/fts-07ca00/\nOfficial notice: https:/
- /www.find-tender.service.gov.uk/Notice/114569-2026\nSource: Find a Tender
-  and Contracts Finder (UK government)\, retrieved 2026-12-22. Contains pu
- blic sector information licensed under the Open Government Licence v3.0. 
- Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-07ca00/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07c2e2@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: Provision of Insurance and Related Services for Engineerin
- g Inspection/Insurance to Poplar HARCA Ltd
-DESCRIPTION:Poplar HARCA Ltd | Max: £450\,000\nDeadline: 2026-12-21 17:00
-  UTC\nDetails: https://standstill.uk/o/fts-07c2e2/\nOfficial notice: http
- s://www.find-tender.service.gov.uk/Notice/111348-2026\nSource: Find a Ten
- der and Contracts Finder (UK government)\, retrieved 2026-12-22. Contains
-  public sector information licensed under the Open Government Licence v3.
- 0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-07c2e2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-065411@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: FCDO Accra British High Commission Offices Redevelopment\,
-  Ghana
-DESCRIPTION:Foreign\, Commonwealth and Development Office | Max: £10\,791
- \,000\nDeadline: 2026-12-21 17:00 UTC\nDetails: https://standstill.uk/o/f
- ts-065411/\nOfficial notice: https://www.find-tender.service.gov.uk/Notic
- e/110383-2026\nSource: Find a Tender and Contracts Finder (UK government)
- \, retrieved 2026-12-22. Contains public sector information licensed unde
- r the Open Government Licence v3.0. Unofficial\; always check the officia
- l notice.
-URL:https://standstill.uk/o/fts-065411/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-060d34@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: CM55 - Vina Beacon
-DESCRIPTION:TRINITY HOUSE | Max: £250\,000\nDeadline: 2026-12-21 17:00 UT
- C\nDetails: https://standstill.uk/o/fts-060d34/\nOfficial notice: https:/
- /www.find-tender.service.gov.uk/Notice/110278-2026\nSource: Find a Tender
-  and Contracts Finder (UK government)\, retrieved 2026-12-22. Contains pu
- blic sector information licensed under the Open Government Licence v3.0. 
- Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-060d34/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07c0d9@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: PROVISION OF SERVICES TO ACCEPT\, PROCESS AND MARKET MIXED
-  AND SOURCE SEPARATED WASTE FOR RECYCLING
-DESCRIPTION:arc21 | Max: £14\,913\,274\nDeadline: 2026-12-21 17:00 UTC\nD
- etails: https://standstill.uk/o/fts-07c0d9/\nOfficial notice: https://www
- .find-tender.service.gov.uk/Notice/110374-2026\nSource: Find a Tender and
-  Contracts Finder (UK government)\, retrieved 2026-12-22. Contains public
-  sector information licensed under the Open Government Licence v3.0. Unof
- ficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-07c0d9/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07bfff@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: PA23 UK4 - Tender notice for Framework Contract for Supply
- ing Vehicle Spare Parts to British Embassy Baghdad
-DESCRIPTION:Foreign\, Commonwealth and Development Office | Max: £430\,00
- 0\nDeadline: 2026-12-21 17:00 UTC\nDetails: https://standstill.uk/o/fts-0
- 7bfff/\nOfficial notice: https://www.find-tender.service.gov.uk/Notice/10
- 9976-2026\nSource: Find a Tender and Contracts Finder (UK government)\, r
- etrieved 2026-12-22. Contains public sector information licensed under th
- e Open Government Licence v3.0. Unofficial\; always check the official no
- tice.
-URL:https://standstill.uk/o/fts-07bfff/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-07bce0@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: Coastal Academies Trust - Catering and Cleaning Services
-DESCRIPTION:COASTAL ACADEMIES TRUST | Max: £12\,489\,157\nDeadline: 2026-
- 12-21 17:00 UTC\nDetails: https://standstill.uk/o/fts-07bce0/\nOfficial n
- otice: https://www.find-tender.service.gov.uk/Notice/108539-2026\nSource:
-  Find a Tender and Contracts Finder (UK government)\, retrieved 2026-12-2
- 2. Contains public sector information licensed under the Open Government 
- Licence v3.0. Unofficial\; always check the official notice.
-URL:https://standstill.uk/o/fts-07bce0/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:uk-tenders-fts-078cd2@standstill.uk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Closes: London's Violence Reduction Unit - Pan London Tertiary Ser
- vice
-DESCRIPTION:Mayor's Office For Policing And Crime | Max: £14\,832\,385\nD
- eadline: 2026-12-21 17:00 UTC\nDetails: https://standstill.uk/o/fts-078cd
- 2/\nOfficial notice: https://www.find-tender.service.gov.uk/Notice/111254
- -2026\nSource: Find a Tender and Contracts Finder (UK government)\, retri
- eved 2026-12-22. Contains public sector information licensed under the Op
- en Government Licence v3.0. Unofficial\; always check the official notice
- .
-URL:https://standstill.uk/o/fts-078cd2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:uk-tenders-fts-07bd32@standstill.uk
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -17275,6 +17114,36 @@ DESCRIPTION:British Museum | Max: £200\,000\nDeadline: 2027-01-20 15:00 U
  ublic sector information licensed under the Open Government Licence v3.0.
   Unofficial\; always check the official notice.
 URL:https://standstill.uk/o/fts-07ccc1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-tenders-fts-07d147@standstill.uk
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: Professional Services: Secondment and Contingent Labour
+DESCRIPTION:SEVERN TRENT WATER LIMITED | Max: £40\,000\,000\nDeadline: 20
+ 27-01-20 17:00 UTC\nDetails: https://standstill.uk/o/fts-07d147/\nOfficia
+ l notice: https://www.find-tender.service.gov.uk/Notice/117952-2026\nSour
+ ce: Find a Tender and Contracts Finder (UK government)\, retrieved 2026-1
+ 2-22. Contains public sector information licensed under the Open Governme
+ nt Licence v3.0. Unofficial\; always check the official notice.
+URL:https://standstill.uk/o/fts-07d147/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-tenders-fts-07c4cc@standstill.uk
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: Chamber Components (Manhole Covers) - Tender
+DESCRIPTION:Anglian Water Services | Max: £16\,800\,000\nDeadline: 2027-0
+ 1-20 17:00 UTC\nDetails: https://standstill.uk/o/fts-07c4cc/\nOfficial no
+ tice: https://www.find-tender.service.gov.uk/Notice/112176-2026\nSource: 
+ Find a Tender and Contracts Finder (UK government)\, retrieved 2026-12-22
+ . Contains public sector information licensed under the Open Government L
+ icence v3.0. Unofficial\; always check the official notice.
+URL:https://standstill.uk/o/fts-07c4cc/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

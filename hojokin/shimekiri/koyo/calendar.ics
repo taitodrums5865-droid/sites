@@ -50,20 +50,6 @@ DESCRIPTION:締め切り 2026年12月28日 23:45\n地域 東京都\n上限
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDKBZMA5/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WfQ000004IHhdUAG@aobaworks.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:締め切り: 令和８年度在宅訪問実施薬局における
- 防犯機器等導入支援事業
-DESCRIPTION:締め切り 2027年1月1日 00:00\n地域 東京都\n上限額
-  5万円\nhttps://aobaworks.com/hojokin/s/a0WfQ000004IHhdUAG/\n出典:Jグ
- ランツ(https://www.jgrants-portal.go.jp/)の情報を補助金・助成
- 金検索が編集・加工。申請の前に公式ページで確かめ
- てください。
-URL:https://aobaworks.com/hojokin/s/a0WfQ000004IHhdUAG/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDYq2MAH@aobaworks.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270128
