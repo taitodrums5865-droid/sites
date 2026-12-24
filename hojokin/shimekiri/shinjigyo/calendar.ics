@@ -7,20 +7,6 @@ X-WR-CALNAME:締め切りが近い新しい事業の補助金・助成金(
  補助金・助成金検索)
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:a0WJ200000CDddZMAT@aobaworks.com
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:締め切り: 【福岡県宗像市】令和8年度 食のまち宗
- 像推進補助金
-DESCRIPTION:締め切り 2026年12月25日 11:00\n地域 福岡県\n上限
- 額 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/
- s/a0WJ200000CDddZMAT/\n出典:Jグランツ(https://www.jgrants-portal.go.
- jp/)の情報を補助金・助成金検索が編集・加工。申請の
- 前に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDddZMAT/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDddaMAD@aobaworks.com
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -263,21 +249,6 @@ DESCRIPTION:締め切り 2027年2月15日 12:00\n地域 全国\n上限額 7
  助成金検索が編集・加工。申請の前に公式ページで確
  かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYk0MAH/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WfQ000004PoIfUAK@aobaworks.com
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-SUMMARY:締め切り: 令和８年度 国内資源循環体制構築に向
- けた再エネ関連製品及びベース素材の全体最適化実証
- 事業
-DESCRIPTION:締め切り 2027年2月15日 14:00\n地域 全国\n上限額 
- 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a0
- WfQ000004PoIfUAK/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/)
- の情報を補助金・助成金検索が編集・加工。申請の前
- に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WfQ000004PoIfUAK/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDdMCMA1@aobaworks.com

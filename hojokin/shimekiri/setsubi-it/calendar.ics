@@ -319,20 +319,6 @@ DESCRIPTION:締め切り 2027年2月26日 23:59\n地域 東京都\n上限
 URL:https://aobaworks.com/hojokin/s/a0WfQ000003ps4fUAA/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WJ200000CDYUVMA5@aobaworks.com
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:締め切り: 【さいたま市】令和８年度さいたま市
- 創エネ・蓄エネ設備導入補助金
-DESCRIPTION:締め切り 2027年3月1日 17:15\n地域 埼玉県\n上限額
-  記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/s/a
- 0WJ200000CDYUVMA5/\n出典:Jグランツ(https://www.jgrants-portal.go.jp/
- )の情報を補助金・助成金検索が編集・加工。申請の前
- に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ200000CDYUVMA5/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WJ200000CDY6GMAX@aobaworks.com
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -543,20 +529,6 @@ DESCRIPTION:締め切り 2027年3月31日 23:59\n地域 全国\n上限額
 URL:https://aobaworks.com/hojokin/s/a0W2x000003QZLqEAO/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0WfQ000004OKWLUA4@aobaworks.com
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
-SUMMARY:締め切り: 東京都生産性向上・職場環境整備等支
- 援事業補助金_消費税仕入控除税額報告
-DESCRIPTION:締め切り 2027年5月31日 23:59\n地域 東京都\n上限
- 額 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/
- s/a0WfQ000004OKWLUA4/\n出典:Jグランツ(https://www.jgrants-portal.go.
- jp/)の情報を補助金・助成金検索が編集・加工。申請の
- 前に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WfQ000004OKWLUA4/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0WfQ000004YQ93UAG@aobaworks.com
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270930
@@ -583,20 +555,6 @@ DESCRIPTION:締め切り 2028年3月31日 17:00\n地域 全国\n上限額
  の情報を補助金・助成金検索が編集・加工。申請の前
  に公式ページで確かめてください。
 URL:https://aobaworks.com/hojokin/s/a0WJ200000CDdtMMAT/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0WJ2000008Av8bMAC@aobaworks.com
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20290215
-DTEND;VALUE=DATE:20290216
-SUMMARY:締め切り: デジタル技術活用推進助成金に係る状
- 況報告等について
-DESCRIPTION:締め切り 2029年2月15日 00:00\n地域 東京都\n上限
- 額 記載なし(公式ページで確認)\nhttps://aobaworks.com/hojokin/
- s/a0WJ2000008Av8bMAC/\n出典:Jグランツ(https://www.jgrants-portal.go.
- jp/)の情報を補助金・助成金検索が編集・加工。申請の
- 前に公式ページで確かめてください。
-URL:https://aobaworks.com/hojokin/s/a0WJ2000008Av8bMAC/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0WJ200000CDYCsMAP@aobaworks.com
