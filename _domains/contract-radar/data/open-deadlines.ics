@@ -11,68 +11,6 @@ X-WR-CALDESC:Deadlines from SAM.gov Contract Opportunities (U.S. General S
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:contract-radar-7946204988f04f568e12503e9b86b010@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Closes: Desktop Barcode and Mobile Printers
-DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-25 13:00 U
- TC-05:00\nDetails: https://setasidebrief.com/o/7946204988f04f568e12503e9b
- 86b010/\nOfficial notice: https://sam.gov/opp/7946204988f04f568e12503e9b8
- 6b010/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
-  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
- main in the United States (17 U.S.C. 105). Unofficial\; always check the 
- official notice.
-URL:https://setasidebrief.com/o/7946204988f04f568e12503e9b86b010/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-5dd4a19299ea4d4ea0dd66bd20173ec9@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Closes: CYLINDER ASSEMBLY\,A
-DESCRIPTION:US COAST GUARD\nDeadline: 2026-12-25 13:00 UTC-05:00\nDetails:
-  https://setasidebrief.com/o/5dd4a19299ea4d4ea0dd66bd20173ec9/\nOfficial 
- notice: https://sam.gov/opp/5dd4a19299ea4d4ea0dd66bd20173ec9/view\nSource
- : SAM.gov Contract Opportunities (U.S. General Services Administration)\,
-  retrieved 2026-12-26. U.S. government work\; public domain in the United
-  States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/5dd4a19299ea4d4ea0dd66bd20173ec9/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-f2b9036b79dc4e4b9fa11b6befbba061@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Closes: NM IHS NAVAJO (1) Health Facilities Improvements
-DESCRIPTION:FEDERAL HIGHWAY ADMINISTRATION\nDeadline: 2026-12-25 12:00 UTC
- -07:00\nDetails: https://setasidebrief.com/o/f2b9036b79dc4e4b9fa11b6befbb
- a061/\nOfficial notice: https://sam.gov/opp/f2b9036b79dc4e4b9fa11b6befbba
- 061/view\nSource: SAM.gov Contract Opportunities (U.S. General Services A
- dministration)\, retrieved 2026-12-26. U.S. government work\; public doma
- in in the United States (17 U.S.C. 105). Unofficial\; always check the of
- ficial notice.
-URL:https://setasidebrief.com/o/f2b9036b79dc4e4b9fa11b6befbba061/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-54a8e334db5f4136bd138d06980fc181@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Closes: Holland North Revetment Repair
-DESCRIPTION:DEPT OF THE ARMY\nDeadline: 2026-12-25 14:00 UTC-05:00\nDetail
- s: https://setasidebrief.com/o/54a8e334db5f4136bd138d06980fc181/\nOfficia
- l notice: https://sam.gov/opp/54a8e334db5f4136bd138d06980fc181/view\nSour
- ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
- \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
- ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/54a8e334db5f4136bd138d06980fc181/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:contract-radar-60016e5098204d31b087e07f7448410e@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -6766,6 +6704,22 @@ URL:https://setasidebrief.com/o/c79d8ac798984f739bd15e7bede67be5/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-3e9430b2236745a6836ce18e682be464@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Closes: W--FL-FWS ARTHUR LOXAHATCHEE-TOILETS
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2026-12-28 15:00 UTC-05:00\nDe
+ tails: https://setasidebrief.com/o/3e9430b2236745a6836ce18e682be464/\nOff
+ icial notice: https://sam.gov/opp/3e9430b2236745a6836ce18e682be464/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/3e9430b2236745a6836ce18e682be464/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-8b4eaf1abf90429886e56076aa3cbf67@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -7039,22 +6993,6 @@ DESCRIPTION:BUREAU OF INDIAN AFFAIRS\nDeadline: 2026-12-28 12:00 UTC-08:00
  the United States (17 U.S.C. 105). Unofficial\; always check the official
   notice.
 URL:https://setasidebrief.com/o/29fe5b993db548c284403a810653a740/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-3e9430b2236745a6836ce18e682be464@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Closes: W--FL-FWS ARTHUR LOXAHATCHEE-TOILETS
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2026-12-28 15:00 UTC-05:00\nDe
- tails: https://setasidebrief.com/o/3e9430b2236745a6836ce18e682be464/\nOff
- icial notice: https://sam.gov/opp/3e9430b2236745a6836ce18e682be464/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/3e9430b2236745a6836ce18e682be464/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -8139,6 +8077,21 @@ URL:https://setasidebrief.com/o/872a4f9464164b1d8abdb96bf696729a/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-21c2f2090a344d7582ff40aab5e08006@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: Various Hose Assemblies. Q&A updated 12/23/26
+DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2026-12-29 07:00 UTC-05:00\nDetail
+ s: https://setasidebrief.com/o/21c2f2090a344d7582ff40aab5e08006/\nOfficia
+ l notice: https://sam.gov/opp/21c2f2090a344d7582ff40aab5e08006/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/21c2f2090a344d7582ff40aab5e08006/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-e5d1e509ea364476935902b38a736d4b@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261229
@@ -8834,6 +8787,38 @@ URL:https://setasidebrief.com/o/842b67f726774b549bc5c829b04c5fdc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-01ccd7ca33d847799a0e945181a2fac1@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: R608--American Sign Language - Interpreter Coverage
+DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-29 13:00 U
+ TC-05:00\nDetails: https://setasidebrief.com/o/01ccd7ca33d847799a0e945181
+ a2fac1/\nOfficial notice: https://sam.gov/opp/01ccd7ca33d847799a0e945181a
+ 2fac1/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
+  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
+ main in the United States (17 U.S.C. 105). Unofficial\; always check the 
+ official notice.
+URL:https://setasidebrief.com/o/01ccd7ca33d847799a0e945181a2fac1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-8fee9398106a454c851f83454082fe2f@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: R608--American Sign Language - Interpreter Coverage
+DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-29 13:00 U
+ TC-05:00\nDetails: https://setasidebrief.com/o/8fee9398106a454c851f834540
+ 82fe2f/\nOfficial notice: https://sam.gov/opp/8fee9398106a454c851f8345408
+ 2fe2f/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
+  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
+ main in the United States (17 U.S.C. 105). Unofficial\; always check the 
+ official notice.
+URL:https://setasidebrief.com/o/8fee9398106a454c851f83454082fe2f/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-804dc5ff6cc442b593c3731983b31e32@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261229
@@ -9043,38 +9028,6 @@ DESCRIPTION:FEDERAL HIGHWAY ADMINISTRATION\nDeadline: 2026-12-29 10:00 UTC
  in in the United States (17 U.S.C. 105). Unofficial\; always check the of
  ficial notice.
 URL:https://setasidebrief.com/o/2d8ae438e5eb4b758e887e23a3bd9541/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-01ccd7ca33d847799a0e945181a2fac1@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Closes: R608--American Sign Language - Interpreter Coverage
-DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-29 13:00 U
- TC-05:00\nDetails: https://setasidebrief.com/o/01ccd7ca33d847799a0e945181
- a2fac1/\nOfficial notice: https://sam.gov/opp/01ccd7ca33d847799a0e945181a
- 2fac1/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
-  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
- main in the United States (17 U.S.C. 105). Unofficial\; always check the 
- official notice.
-URL:https://setasidebrief.com/o/01ccd7ca33d847799a0e945181a2fac1/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-8fee9398106a454c851f83454082fe2f@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Closes: R608--American Sign Language - Interpreter Coverage
-DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-29 13:00 U
- TC-05:00\nDetails: https://setasidebrief.com/o/8fee9398106a454c851f834540
- 82fe2f/\nOfficial notice: https://sam.gov/opp/8fee9398106a454c851f8345408
- 2fe2f/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
-  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
- main in the United States (17 U.S.C. 105). Unofficial\; always check the 
- official notice.
-URL:https://setasidebrief.com/o/8fee9398106a454c851f83454082fe2f/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9659,6 +9612,22 @@ URL:https://setasidebrief.com/o/cdfdf47169304ad3acb673887c452771/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-4c60ae1264104cc683b64c0242cdd893@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: 99--ARROW CANYON KIOSK SIGNS DESIGN AND PURCHASE
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2026-12-29 13:00 UTC-08:00\nDe
+ tails: https://setasidebrief.com/o/4c60ae1264104cc683b64c0242cdd893/\nOff
+ icial notice: https://sam.gov/opp/4c60ae1264104cc683b64c0242cdd893/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/4c60ae1264104cc683b64c0242cdd893/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-1b166b65b9df437b86fdb3aa42374804@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261229
@@ -9835,22 +9804,6 @@ URL:https://setasidebrief.com/o/c8e7ed42488b4c99ac074a3a6fe1b5b7/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:contract-radar-4c60ae1264104cc683b64c0242cdd893@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Closes: 99--ARROW CANYON KIOSK SIGNS DESIGN AND PURCHASE
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2026-12-29 13:00 UTC-08:00\nDe
- tails: https://setasidebrief.com/o/4c60ae1264104cc683b64c0242cdd893/\nOff
- icial notice: https://sam.gov/opp/4c60ae1264104cc683b64c0242cdd893/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/4c60ae1264104cc683b64c0242cdd893/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:contract-radar-a7a7408cc1664919bc808b43744d3537@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261229
@@ -9863,6 +9816,22 @@ DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2026-12-29 16:30 UTC-05:00\nDetail
  \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
  ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
 URL:https://setasidebrief.com/o/a7a7408cc1664919bc808b43744d3537/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-6bf3ea3688344c8983832fd2fca1c644@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: Swagelok Fittings
+DESCRIPTION:NATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nDeadline: 2026-
+ 12-29 16:00 UTC-06:00\nDetails: https://setasidebrief.com/o/6bf3ea3688344
+ c8983832fd2fca1c644/\nOfficial notice: https://sam.gov/opp/6bf3ea3688344c
+ 8983832fd2fca1c644/view\nSource: SAM.gov Contract Opportunities (U.S. Gen
+ eral Services Administration)\, retrieved 2026-12-26. U.S. government wor
+ k\; public domain in the United States (17 U.S.C. 105). Unofficial\; alwa
+ ys check the official notice.
+URL:https://setasidebrief.com/o/6bf3ea3688344c8983832fd2fca1c644/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10071,22 +10040,6 @@ DESCRIPTION:DEPT OF THE AIR FORCE\nDeadline: 2026-12-29 17:00 UTC-05:00\nD
   United States (17 U.S.C. 105). Unofficial\; always check the official no
  tice.
 URL:https://setasidebrief.com/o/ae1e0fb157ac45b2a5857f51ece3d15d/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-6bf3ea3688344c8983832fd2fca1c644@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Closes: Swagelok Fittings
-DESCRIPTION:NATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nDeadline: 2026-
- 12-29 16:00 UTC-06:00\nDetails: https://setasidebrief.com/o/6bf3ea3688344
- c8983832fd2fca1c644/\nOfficial notice: https://sam.gov/opp/6bf3ea3688344c
- 8983832fd2fca1c644/view\nSource: SAM.gov Contract Opportunities (U.S. Gen
- eral Services Administration)\, retrieved 2026-12-26. U.S. government wor
- k\; public domain in the United States (17 U.S.C. 105). Unofficial\; alwa
- ys check the official notice.
-URL:https://setasidebrief.com/o/6bf3ea3688344c8983832fd2fca1c644/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10937,6 +10890,22 @@ DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-30 10:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/a2e1ceaad3d64e6aac0b84a9639cc41e/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-cc19402dff4149bb956eb28fe6b71d02@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Closes: C3 CASREP BALLAST PIPE FOR USS LEWIS B PULLER (ESB-3) FY27
+  MTA WI 0509
+DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2026-12-30 10:00 UTC-05:00\nDetail
+ s: https://setasidebrief.com/o/cc19402dff4149bb956eb28fe6b71d02/\nOfficia
+ l notice: https://sam.gov/opp/cc19402dff4149bb956eb28fe6b71d02/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/cc19402dff4149bb956eb28fe6b71d02/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12671,6 +12640,22 @@ URL:https://setasidebrief.com/o/9c9233d15ab44cf3b5d20b11ffc33299/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-501964a8e4b54cdd824a118efdc4a20e@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Closes: S--The purpose of this solicitation is to provide jan
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2026-12-30 17:00 UTC-08:00\nDe
+ tails: https://setasidebrief.com/o/501964a8e4b54cdd824a118efdc4a20e/\nOff
+ icial notice: https://sam.gov/opp/501964a8e4b54cdd824a118efdc4a20e/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/501964a8e4b54cdd824a118efdc4a20e/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-d20165a7f22b4e37aa2607d0611dc9be@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -12732,22 +12717,6 @@ DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-30 17:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/0d613416301143c9887627e0d7b73d0e/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-501964a8e4b54cdd824a118efdc4a20e@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Closes: S--The purpose of this solicitation is to provide jan
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2026-12-30 17:00 UTC-08:00\nDe
- tails: https://setasidebrief.com/o/501964a8e4b54cdd824a118efdc4a20e/\nOff
- icial notice: https://sam.gov/opp/501964a8e4b54cdd824a118efdc4a20e/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/501964a8e4b54cdd824a118efdc4a20e/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13554,6 +13523,22 @@ URL:https://setasidebrief.com/o/25b5448f9a4f484fb18e67fa38b6546d/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-832dc2f7d29a4c7ba481c4596278632d@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: J045--36C25927Q0088| HEATER EXCHANGE REPAIR
+DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-31 12:00 U
+ TC-07:00\nDetails: https://setasidebrief.com/o/832dc2f7d29a4c7ba481c45962
+ 78632d/\nOfficial notice: https://sam.gov/opp/832dc2f7d29a4c7ba481c459627
+ 8632d/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
+  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
+ main in the United States (17 U.S.C. 105). Unofficial\; always check the 
+ official notice.
+URL:https://setasidebrief.com/o/832dc2f7d29a4c7ba481c4596278632d/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-ebb10a1f490d4e92ad9fb922e361cbad@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -13693,22 +13678,6 @@ DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-31 13:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/795f69ae1cd54a07914ddb08d0ec2138/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-832dc2f7d29a4c7ba481c4596278632d@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Closes: J045--36C25927Q0088| HEATER EXCHANGE REPAIR
-DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2026-12-31 12:00 U
- TC-07:00\nDetails: https://setasidebrief.com/o/832dc2f7d29a4c7ba481c45962
- 78632d/\nOfficial notice: https://sam.gov/opp/832dc2f7d29a4c7ba481c459627
- 8632d/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
-  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
- main in the United States (17 U.S.C. 105). Unofficial\; always check the 
- official notice.
-URL:https://setasidebrief.com/o/832dc2f7d29a4c7ba481c4596278632d/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -14313,6 +14282,22 @@ URL:https://setasidebrief.com/o/8a80cfa6ffe74906acda31fd9a1e880f/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-4c8e8fd3ce5244358c5f114890058ada@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: Z--ELECTRICAL REPAIR-GREEN RIVER NWR-KY
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2026-12-31 17:00 UTC-06:00\nDe
+ tails: https://setasidebrief.com/o/4c8e8fd3ce5244358c5f114890058ada/\nOff
+ icial notice: https://sam.gov/opp/4c8e8fd3ce5244358c5f114890058ada/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/4c8e8fd3ce5244358c5f114890058ada/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-0618c890a728418a89f88bd0c6677f6f@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -14470,22 +14455,6 @@ URL:https://setasidebrief.com/o/848ce7b765404ffea87914b22ab2ea11/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:contract-radar-4c8e8fd3ce5244358c5f114890058ada@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Closes: Z--ELECTRICAL REPAIR-GREEN RIVER NWR-KY
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2026-12-31 17:00 UTC-06:00\nDe
- tails: https://setasidebrief.com/o/4c8e8fd3ce5244358c5f114890058ada/\nOff
- icial notice: https://sam.gov/opp/4c8e8fd3ce5244358c5f114890058ada/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/4c8e8fd3ce5244358c5f114890058ada/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:contract-radar-e0807f3d44e14856b6129c8189ce29e0@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -14582,6 +14551,21 @@ URL:https://setasidebrief.com/o/192c105687b44582a21d211c56a3cdac/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-01b8e854d0804d7ca55964ecf03c4237@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: Pratt and Whitney Labmaster Universal Model 175
+DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2026-12-31 17:00 UTC-08:00\nDetail
+ s: https://setasidebrief.com/o/01b8e854d0804d7ca55964ecf03c4237/\nOfficia
+ l notice: https://sam.gov/opp/01b8e854d0804d7ca55964ecf03c4237/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/01b8e854d0804d7ca55964ecf03c4237/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-69aa9e98c35146bbaf2493f3acba0353@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -14598,18 +14582,20 @@ URL:https://setasidebrief.com/o/69aa9e98c35146bbaf2493f3acba0353/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:contract-radar-01b8e854d0804d7ca55964ecf03c4237@setasidebrief.com
+UID:contract-radar-2666accee16b4ad88b66dd7f9f76f74c@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Closes: Pratt and Whitney Labmaster Universal Model 175
-DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2026-12-31 17:00 UTC-08:00\nDetail
- s: https://setasidebrief.com/o/01b8e854d0804d7ca55964ecf03c4237/\nOfficia
- l notice: https://sam.gov/opp/01b8e854d0804d7ca55964ecf03c4237/view\nSour
- ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
- \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
- ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/01b8e854d0804d7ca55964ecf03c4237/
+SUMMARY:Closes: Washington\, DC Conference Facility Rental and Audiovisual
+  Services � February 1�4\, 2027
+DESCRIPTION:INDIAN HEALTH SERVICE\nDeadline: 2026-12-31 23:59 UTC-05:00\nD
+ etails: https://setasidebrief.com/o/2666accee16b4ad88b66dd7f9f76f74c/\nOf
+ ficial notice: https://sam.gov/opp/2666accee16b4ad88b66dd7f9f76f74c/view\
+ nSource: SAM.gov Contract Opportunities (U.S. General Services Administra
+ tion)\, retrieved 2026-12-26. U.S. government work\; public domain in the
+  United States (17 U.S.C. 105). Unofficial\; always check the official no
+ tice.
+URL:https://setasidebrief.com/o/2666accee16b4ad88b66dd7f9f76f74c/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -14722,23 +14708,6 @@ DESCRIPTION:AGRICULTURAL MARKETING SERVICE\nDeadline: 2026-12-31 23:59 UTC
  in in the United States (17 U.S.C. 105). Unofficial\; always check the of
  ficial notice.
 URL:https://setasidebrief.com/o/bdd37d25e14046ac9a4398d838316b42/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-2666accee16b4ad88b66dd7f9f76f74c@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Closes: Washington\, DC Conference Facility Rental and Audiovisual
-  Services � February 1�4\, 2027
-DESCRIPTION:INDIAN HEALTH SERVICE\nDeadline: 2026-12-31 23:59 UTC-05:00\nD
- etails: https://setasidebrief.com/o/2666accee16b4ad88b66dd7f9f76f74c/\nOf
- ficial notice: https://sam.gov/opp/2666accee16b4ad88b66dd7f9f76f74c/view\
- nSource: SAM.gov Contract Opportunities (U.S. General Services Administra
- tion)\, retrieved 2026-12-26. U.S. government work\; public domain in the
-  United States (17 U.S.C. 105). Unofficial\; always check the official no
- tice.
-URL:https://setasidebrief.com/o/2666accee16b4ad88b66dd7f9f76f74c/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -15946,6 +15915,21 @@ URL:https://setasidebrief.com/o/2af01fdbb5af425da3127ce79f3a1d61/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-4eb3aa3cd0f546f1902c50ee0b373af6@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Closes: OEM Elliot 25 Man Self Inflating Life Raft Replacements
+DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-04 10:00 UTC-05:00\nDetail
+ s: https://setasidebrief.com/o/4eb3aa3cd0f546f1902c50ee0b373af6/\nOfficia
+ l notice: https://sam.gov/opp/4eb3aa3cd0f546f1902c50ee0b373af6/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/4eb3aa3cd0f546f1902c50ee0b373af6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-8659bdc4a659487ba0b33cec69010258@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -16919,6 +16903,22 @@ URL:https://setasidebrief.com/o/ea22f69427304631826237d4ed1e65eb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-9d5825a27c4f4a80989e9ad15c581760@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Closes: F--WHB HAY RIDGECREST V2
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-04 11:00 UTC-08:00\nDe
+ tails: https://setasidebrief.com/o/9d5825a27c4f4a80989e9ad15c581760/\nOff
+ icial notice: https://sam.gov/opp/9d5825a27c4f4a80989e9ad15c581760/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/9d5825a27c4f4a80989e9ad15c581760/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-e8ca6f7b8e0d44aab9543033685493ac@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -17393,22 +17393,6 @@ DESCRIPTION:US COAST GUARD\nDeadline: 2027-01-04 14:00 UTC-05:00\nDetails:
   retrieved 2026-12-26. U.S. government work\; public domain in the United
   States (17 U.S.C. 105). Unofficial\; always check the official notice.
 URL:https://setasidebrief.com/o/b24f5b0b3f464ab6bd9d293fcd584562/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-9d5825a27c4f4a80989e9ad15c581760@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Closes: F--WHB HAY RIDGECREST V2
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-04 11:00 UTC-08:00\nDe
- tails: https://setasidebrief.com/o/9d5825a27c4f4a80989e9ad15c581760/\nOff
- icial notice: https://sam.gov/opp/9d5825a27c4f4a80989e9ad15c581760/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/9d5825a27c4f4a80989e9ad15c581760/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -24226,6 +24210,38 @@ URL:https://setasidebrief.com/o/960b52f9441d4a39ac2f498595687c24/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-c03527e127ae4dd89bed734bb10ec892@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Portable Restroom Trailers (BPA)\, Barnes ANGB\, Westfield
+ \, MA
+DESCRIPTION:DEPT OF THE ARMY\nDeadline: 2027-01-07 14:00 UTC-05:00\nDetail
+ s: https://setasidebrief.com/o/c03527e127ae4dd89bed734bb10ec892/\nOfficia
+ l notice: https://sam.gov/opp/c03527e127ae4dd89bed734bb10ec892/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/c03527e127ae4dd89bed734bb10ec892/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-65f97592ab194e61b954438b03a473bf@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: NAMA Exterior Cleaning
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-07 14:00 UTC-05:00\nDe
+ tails: https://setasidebrief.com/o/65f97592ab194e61b954438b03a473bf/\nOff
+ icial notice: https://sam.gov/opp/65f97592ab194e61b954438b03a473bf/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/65f97592ab194e61b954438b03a473bf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-9bb957c08a4444f8b0c89a73891bec7e@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -24305,38 +24321,6 @@ DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2027-01-07 14:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/6088dc3853254f72834b412f37aea800/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-c03527e127ae4dd89bed734bb10ec892@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Closes: Portable Restroom Trailers (BPA)\, Barnes ANGB\, Westfield
- \, MA
-DESCRIPTION:DEPT OF THE ARMY\nDeadline: 2027-01-07 14:00 UTC-05:00\nDetail
- s: https://setasidebrief.com/o/c03527e127ae4dd89bed734bb10ec892/\nOfficia
- l notice: https://sam.gov/opp/c03527e127ae4dd89bed734bb10ec892/view\nSour
- ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
- \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
- ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/c03527e127ae4dd89bed734bb10ec892/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-65f97592ab194e61b954438b03a473bf@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Closes: NAMA Exterior Cleaning
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-07 14:00 UTC-05:00\nDe
- tails: https://setasidebrief.com/o/65f97592ab194e61b954438b03a473bf/\nOff
- icial notice: https://sam.gov/opp/65f97592ab194e61b954438b03a473bf/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/65f97592ab194e61b954438b03a473bf/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -25066,6 +25050,39 @@ URL:https://setasidebrief.com/o/0594b536faa441fd9b1b11e93316a2d6/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-7a8a9c80cb324881a94f2a18f00565c2@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: Lease of Office Space within Jackson\, MS. Request for Lea
+ se Proposals (RLP) #26NAT01
+DESCRIPTION:PUBLIC BUILDINGS SERVICE\nDeadline: 2027-01-07 20:00 UTC-05:00
+ \nDetails: https://setasidebrief.com/o/7a8a9c80cb324881a94f2a18f00565c2/\
+ nOfficial notice: https://sam.gov/opp/7a8a9c80cb324881a94f2a18f00565c2/vi
+ ew\nSource: SAM.gov Contract Opportunities (U.S. General Services Adminis
+ tration)\, retrieved 2026-12-26. U.S. government work\; public domain in 
+ the United States (17 U.S.C. 105). Unofficial\; always check the official
+  notice.
+URL:https://setasidebrief.com/o/7a8a9c80cb324881a94f2a18f00565c2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-12aee50197b0446ea0e136ddf74af17a@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: HOOVER DAM COMMERCIAL SCRUBBER
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-07 17:00 UTC-08:00\nDe
+ tails: https://setasidebrief.com/o/12aee50197b0446ea0e136ddf74af17a/\nOff
+ icial notice: https://sam.gov/opp/12aee50197b0446ea0e136ddf74af17a/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/12aee50197b0446ea0e136ddf74af17a/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-78e1db9ac6aa4d58b872c7c5d50e52ca@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -25251,39 +25268,6 @@ URL:https://setasidebrief.com/o/f085fbada70b4ed9a86ab70ec65bef20/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:contract-radar-12aee50197b0446ea0e136ddf74af17a@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Closes: HOOVER DAM COMMERCIAL SCRUBBER
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-07 17:00 UTC-08:00\nDe
- tails: https://setasidebrief.com/o/12aee50197b0446ea0e136ddf74af17a/\nOff
- icial notice: https://sam.gov/opp/12aee50197b0446ea0e136ddf74af17a/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/12aee50197b0446ea0e136ddf74af17a/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-7a8a9c80cb324881a94f2a18f00565c2@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Closes: Lease of Office Space within Jackson\, MS. Request for Lea
- se Proposals (RLP) #26NAT01
-DESCRIPTION:PUBLIC BUILDINGS SERVICE\nDeadline: 2027-01-07 20:00 UTC-05:00
- \nDetails: https://setasidebrief.com/o/7a8a9c80cb324881a94f2a18f00565c2/\
- nOfficial notice: https://sam.gov/opp/7a8a9c80cb324881a94f2a18f00565c2/vi
- ew\nSource: SAM.gov Contract Opportunities (U.S. General Services Adminis
- tration)\, retrieved 2026-12-26. U.S. government work\; public domain in 
- the United States (17 U.S.C. 105). Unofficial\; always check the official
-  notice.
-URL:https://setasidebrief.com/o/7a8a9c80cb324881a94f2a18f00565c2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:contract-radar-9ff47dba5e914e4596e81e1631f9fde3@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -25378,6 +25362,21 @@ URL:https://setasidebrief.com/o/7980ac1e6d374c508ea3a994393bb188/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-a9c722b7e83a471fb0b9249ae251321e@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: OEM Crane Centerline Replacement Crane Skin Sea Valves
+DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-08 10:00 UTC-05:00\nDetail
+ s: https://setasidebrief.com/o/a9c722b7e83a471fb0b9249ae251321e/\nOfficia
+ l notice: https://sam.gov/opp/a9c722b7e83a471fb0b9249ae251321e/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/a9c722b7e83a471fb0b9249ae251321e/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-2f0968addd5c40f9a43b3fa810c79e9e@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -25407,21 +25406,6 @@ DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2027-01-08 10:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/8df7d3b6a00b47d0a74267caf21baaba/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-a9c722b7e83a471fb0b9249ae251321e@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Closes: OEM Crane Centerline Replacement Crane Skin Sea Valves
-DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-08 10:00 UTC-05:00\nDetail
- s: https://setasidebrief.com/o/a9c722b7e83a471fb0b9249ae251321e/\nOfficia
- l notice: https://sam.gov/opp/a9c722b7e83a471fb0b9249ae251321e/view\nSour
- ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
- \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
- ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/a9c722b7e83a471fb0b9249ae251321e/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -25650,6 +25634,22 @@ URL:https://setasidebrief.com/o/c89e4a159fc54902952c59e6798de92c/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-fd9fd964021e4b54baf45f3a38a9b2bc@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: Laboratory Proficiency Testing
+DESCRIPTION:INDIAN HEALTH SERVICE\nDeadline: 2027-01-08 10:00 UTC-07:00\nD
+ etails: https://setasidebrief.com/o/fd9fd964021e4b54baf45f3a38a9b2bc/\nOf
+ ficial notice: https://sam.gov/opp/fd9fd964021e4b54baf45f3a38a9b2bc/view\
+ nSource: SAM.gov Contract Opportunities (U.S. General Services Administra
+ tion)\, retrieved 2026-12-26. U.S. government work\; public domain in the
+  United States (17 U.S.C. 105). Unofficial\; always check the official no
+ tice.
+URL:https://setasidebrief.com/o/fd9fd964021e4b54baf45f3a38a9b2bc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-6b61333f26404180919342e5ebc5a409@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -25791,22 +25791,6 @@ DESCRIPTION:OFFICE OF PROCUREMENT OPERATIONS\nDeadline: 2027-01-08 12:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/6b343143a6eb48dfb821bce5f4fb1945/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-fd9fd964021e4b54baf45f3a38a9b2bc@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Closes: Laboratory Proficiency Testing
-DESCRIPTION:INDIAN HEALTH SERVICE\nDeadline: 2027-01-08 10:00 UTC-07:00\nD
- etails: https://setasidebrief.com/o/fd9fd964021e4b54baf45f3a38a9b2bc/\nOf
- ficial notice: https://sam.gov/opp/fd9fd964021e4b54baf45f3a38a9b2bc/view\
- nSource: SAM.gov Contract Opportunities (U.S. General Services Administra
- tion)\, retrieved 2026-12-26. U.S. government work\; public domain in the
-  United States (17 U.S.C. 105). Unofficial\; always check the official no
- tice.
-URL:https://setasidebrief.com/o/fd9fd964021e4b54baf45f3a38a9b2bc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -26922,6 +26906,23 @@ URL:https://setasidebrief.com/o/ce4b431d02524c798977626e15881c94/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-77cfa45a0014429d90d3a5ebd80b4566@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: S--Henry Mountains Field Station Recreation Site Cleaning 
+ Services
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-08 14:00 UTC-07:00\nDe
+ tails: https://setasidebrief.com/o/77cfa45a0014429d90d3a5ebd80b4566/\nOff
+ icial notice: https://sam.gov/opp/77cfa45a0014429d90d3a5ebd80b4566/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/77cfa45a0014429d90d3a5ebd80b4566/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-c3df0aed9e10443ca03dfe0bfa5e35f9@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -27170,23 +27171,6 @@ DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2027-01-08 16:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/495b9510033e408aa1a7231eab653285/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-77cfa45a0014429d90d3a5ebd80b4566@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Closes: S--Henry Mountains Field Station Recreation Site Cleaning 
- Services
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-08 14:00 UTC-07:00\nDe
- tails: https://setasidebrief.com/o/77cfa45a0014429d90d3a5ebd80b4566/\nOff
- icial notice: https://sam.gov/opp/77cfa45a0014429d90d3a5ebd80b4566/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/77cfa45a0014429d90d3a5ebd80b4566/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -30543,6 +30527,21 @@ URL:https://setasidebrief.com/o/7cfc198b624448dd980f3771d131617f/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-fdf76ee3b97c4b3298c3f98383433c3b@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Closes: USS Essex Hoist Blocks
+DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-11 12:00 UTC-10:00\nDetail
+ s: https://setasidebrief.com/o/fdf76ee3b97c4b3298c3f98383433c3b/\nOfficia
+ l notice: https://sam.gov/opp/fdf76ee3b97c4b3298c3f98383433c3b/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/fdf76ee3b97c4b3298c3f98383433c3b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-3126f73de290488d8b8ba39dace6c45d@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270111
@@ -30555,6 +30554,21 @@ DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-11 12:00 UTC-10:00\nDetail
  \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
  ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
 URL:https://setasidebrief.com/o/3126f73de290488d8b8ba39dace6c45d/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-19aed24562c84c3e9b9c7097dcb85981@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Closes: USS Essex Hoist Blocks
+DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-11 12:00 UTC-10:00\nDetail
+ s: https://setasidebrief.com/o/19aed24562c84c3e9b9c7097dcb85981/\nOfficia
+ l notice: https://sam.gov/opp/19aed24562c84c3e9b9c7097dcb85981/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/19aed24562c84c3e9b9c7097dcb85981/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -30767,36 +30781,6 @@ DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2027-01-11 17:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/83a6995d3acf462987da47b9b1684e0e/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-fdf76ee3b97c4b3298c3f98383433c3b@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:Closes: USS Essex Hoist Blocks
-DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-11 12:00 UTC-10:00\nDetail
- s: https://setasidebrief.com/o/fdf76ee3b97c4b3298c3f98383433c3b/\nOfficia
- l notice: https://sam.gov/opp/fdf76ee3b97c4b3298c3f98383433c3b/view\nSour
- ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
- \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
- ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/fdf76ee3b97c4b3298c3f98383433c3b/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-19aed24562c84c3e9b9c7097dcb85981@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:Closes: USS Essex Hoist Blocks
-DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-11 12:00 UTC-10:00\nDetail
- s: https://setasidebrief.com/o/19aed24562c84c3e9b9c7097dcb85981/\nOfficia
- l notice: https://sam.gov/opp/19aed24562c84c3e9b9c7097dcb85981/view\nSour
- ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
- \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
- ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/19aed24562c84c3e9b9c7097dcb85981/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -31069,6 +31053,22 @@ URL:https://setasidebrief.com/o/2a9c0bb593be475ca097d783fbbc5b5a/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-9a8e4903fd544c83aaeac9fe30f026c2@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Closes: National Park Service - Nuclear Lake Dam Repairs
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-12 12:00 UTC-05:00\nDe
+ tails: https://setasidebrief.com/o/9a8e4903fd544c83aaeac9fe30f026c2/\nOff
+ icial notice: https://sam.gov/opp/9a8e4903fd544c83aaeac9fe30f026c2/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/9a8e4903fd544c83aaeac9fe30f026c2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-7d2b829eb6b04041811bdeb52b7123e3@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270112
@@ -31116,19 +31116,19 @@ URL:https://setasidebrief.com/o/7e90b28f0f1847c78735255fceb6cb44/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:contract-radar-9a8e4903fd544c83aaeac9fe30f026c2@setasidebrief.com
+UID:contract-radar-643ab73d69044698adc6f26e3701b9be@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Closes: National Park Service - Nuclear Lake Dam Repairs
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-12 12:00 UTC-05:00\nDe
- tails: https://setasidebrief.com/o/9a8e4903fd544c83aaeac9fe30f026c2/\nOff
- icial notice: https://sam.gov/opp/9a8e4903fd544c83aaeac9fe30f026c2/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/9a8e4903fd544c83aaeac9fe30f026c2/
+SUMMARY:Closes: Water System Maintenance
+DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2027-01-12 10:00 U
+ TC-08:00\nDetails: https://setasidebrief.com/o/643ab73d69044698adc6f26e37
+ 01b9be/\nOfficial notice: https://sam.gov/opp/643ab73d69044698adc6f26e370
+ 1b9be/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
+  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
+ main in the United States (17 U.S.C. 105). Unofficial\; always check the 
+ official notice.
+URL:https://setasidebrief.com/o/643ab73d69044698adc6f26e3701b9be/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -31211,19 +31211,20 @@ URL:https://setasidebrief.com/o/9b052bd419c843deb85e703a84c83a74/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:contract-radar-643ab73d69044698adc6f26e3701b9be@setasidebrief.com
+UID:contract-radar-01f3a1b59eb747a1abe6aee87754a238@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Closes: Water System Maintenance
-DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2027-01-12 10:00 U
- TC-08:00\nDetails: https://setasidebrief.com/o/643ab73d69044698adc6f26e37
- 01b9be/\nOfficial notice: https://sam.gov/opp/643ab73d69044698adc6f26e370
- 1b9be/view\nSource: SAM.gov Contract Opportunities (U.S. General Services
-  Administration)\, retrieved 2026-12-26. U.S. government work\; public do
- main in the United States (17 U.S.C. 105). Unofficial\; always check the 
- official notice.
-URL:https://setasidebrief.com/o/643ab73d69044698adc6f26e3701b9be/
+SUMMARY:Closes: Grand Jury and Deposition Court Reporting Services for the
+  US Attorneys Office\, Central District of California
+DESCRIPTION:OFFICES\, BOARDS AND DIVISIONS\nDeadline: 2027-01-12 14:00 UTC
+ -05:00\nDetails: https://setasidebrief.com/o/01f3a1b59eb747a1abe6aee87754
+ a238/\nOfficial notice: https://sam.gov/opp/01f3a1b59eb747a1abe6aee87754a
+ 238/view\nSource: SAM.gov Contract Opportunities (U.S. General Services A
+ dministration)\, retrieved 2026-12-26. U.S. government work\; public doma
+ in in the United States (17 U.S.C. 105). Unofficial\; always check the of
+ ficial notice.
+URL:https://setasidebrief.com/o/01f3a1b59eb747a1abe6aee87754a238/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -31302,23 +31303,6 @@ DESCRIPTION:US COAST GUARD\nDeadline: 2027-01-12 14:00 UTC-05:00\nDetails:
   retrieved 2026-12-26. U.S. government work\; public domain in the United
   States (17 U.S.C. 105). Unofficial\; always check the official notice.
 URL:https://setasidebrief.com/o/ad9932fc0fb4447bb35893cb3741fe48/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-01f3a1b59eb747a1abe6aee87754a238@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Closes: Grand Jury and Deposition Court Reporting Services for the
-  US Attorneys Office\, Central District of California
-DESCRIPTION:OFFICES\, BOARDS AND DIVISIONS\nDeadline: 2027-01-12 14:00 UTC
- -05:00\nDetails: https://setasidebrief.com/o/01f3a1b59eb747a1abe6aee87754
- a238/\nOfficial notice: https://sam.gov/opp/01f3a1b59eb747a1abe6aee87754a
- 238/view\nSource: SAM.gov Contract Opportunities (U.S. General Services A
- dministration)\, retrieved 2026-12-26. U.S. government work\; public doma
- in in the United States (17 U.S.C. 105). Unofficial\; always check the of
- ficial notice.
-URL:https://setasidebrief.com/o/01f3a1b59eb747a1abe6aee87754a238/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -32580,22 +32564,6 @@ URL:https://setasidebrief.com/o/71e60baa70d040fb8164ad2bc32ae301/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:contract-radar-5adc4e240b334554ba5fe3d58b5c2d9e@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Closes: 71--Isleta Elementary School Classroom Furniture Repla
-DESCRIPTION:BUREAU OF INDIAN AFFAIRS\nDeadline: 2027-01-13 16:00 UTC-06:00
- \nDetails: https://setasidebrief.com/o/5adc4e240b334554ba5fe3d58b5c2d9e/\
- nOfficial notice: https://sam.gov/opp/5adc4e240b334554ba5fe3d58b5c2d9e/vi
- ew\nSource: SAM.gov Contract Opportunities (U.S. General Services Adminis
- tration)\, retrieved 2026-12-26. U.S. government work\; public domain in 
- the United States (17 U.S.C. 105). Unofficial\; always check the official
-  notice.
-URL:https://setasidebrief.com/o/5adc4e240b334554ba5fe3d58b5c2d9e/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:contract-radar-022336ab0ddb41e2a1b0d29f6bae99e6@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270113
@@ -32609,6 +32577,22 @@ DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-13 17:00 UTC-05:00\nDe
  United States (17 U.S.C. 105). Unofficial\; always check the official not
  ice.
 URL:https://setasidebrief.com/o/022336ab0ddb41e2a1b0d29f6bae99e6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-5adc4e240b334554ba5fe3d58b5c2d9e@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Closes: 71--Isleta Elementary School Classroom Furniture Repla
+DESCRIPTION:BUREAU OF INDIAN AFFAIRS\nDeadline: 2027-01-13 16:00 UTC-06:00
+ \nDetails: https://setasidebrief.com/o/5adc4e240b334554ba5fe3d58b5c2d9e/\
+ nOfficial notice: https://sam.gov/opp/5adc4e240b334554ba5fe3d58b5c2d9e/vi
+ ew\nSource: SAM.gov Contract Opportunities (U.S. General Services Adminis
+ tration)\, retrieved 2026-12-26. U.S. government work\; public domain in 
+ the United States (17 U.S.C. 105). Unofficial\; always check the official
+  notice.
+URL:https://setasidebrief.com/o/5adc4e240b334554ba5fe3d58b5c2d9e/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -36749,6 +36733,22 @@ URL:https://setasidebrief.com/o/4b10d09a956347d98f4d7328647bc998/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-693283e431714088a179f762deba1562@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Closes: S--EROS Facilities O&M Support Services
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-19 14:00 UTC-05:00\nDe
+ tails: https://setasidebrief.com/o/693283e431714088a179f762deba1562/\nOff
+ icial notice: https://sam.gov/opp/693283e431714088a179f762deba1562/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/693283e431714088a179f762deba1562/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-0160b52bc0724e378c1c03dc970106a5@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270119
@@ -36924,22 +36924,6 @@ DESCRIPTION:VETERANS AFFAIRS\, DEPARTMENT OF\nDeadline: 2027-01-19 14:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/70245311c5e3460c9ede6aa2756fa2c7/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-693283e431714088a179f762deba1562@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Closes: S--EROS Facilities O&M Support Services
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-19 14:00 UTC-05:00\nDe
- tails: https://setasidebrief.com/o/693283e431714088a179f762deba1562/\nOff
- icial notice: https://sam.gov/opp/693283e431714088a179f762deba1562/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/693283e431714088a179f762deba1562/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37308,6 +37292,22 @@ URL:https://setasidebrief.com/o/16f40f85a40942848144e130e2eb6ba7/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-6c5256c6b7554a57b27891a7dcb77a42@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: ANTIETAM NATIONAL BATTLEFIELD - REPLACE OUTDATED A
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-20 12:00 UTC-05:00\nDe
+ tails: https://setasidebrief.com/o/6c5256c6b7554a57b27891a7dcb77a42/\nOff
+ icial notice: https://sam.gov/opp/6c5256c6b7554a57b27891a7dcb77a42/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/6c5256c6b7554a57b27891a7dcb77a42/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-df1f5b2d42ba45628b8e7ae752c8b655@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -37322,22 +37322,6 @@ DESCRIPTION:OFFICE OF PROCUREMENT OPERATIONS\nDeadline: 2027-01-20 12:00 U
  main in the United States (17 U.S.C. 105). Unofficial\; always check the 
  official notice.
 URL:https://setasidebrief.com/o/df1f5b2d42ba45628b8e7ae752c8b655/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-6c5256c6b7554a57b27891a7dcb77a42@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Closes: ANTIETAM NATIONAL BATTLEFIELD - REPLACE OUTDATED A
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-20 12:00 UTC-05:00\nDe
- tails: https://setasidebrief.com/o/6c5256c6b7554a57b27891a7dcb77a42/\nOff
- icial notice: https://sam.gov/opp/6c5256c6b7554a57b27891a7dcb77a42/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/6c5256c6b7554a57b27891a7dcb77a42/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37524,6 +37508,22 @@ URL:https://setasidebrief.com/o/4e39cdb3eaed481ca0ce10d27f0fd6f0/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-49436a00f14a4006beb9431081815108@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: US Wildland Fire Service Large Airtankers
+DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-20 13:00 UTC-07:00\nDe
+ tails: https://setasidebrief.com/o/49436a00f14a4006beb9431081815108/\nOff
+ icial notice: https://sam.gov/opp/49436a00f14a4006beb9431081815108/view\n
+ Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
+ ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
+ United States (17 U.S.C. 105). Unofficial\; always check the official not
+ ice.
+URL:https://setasidebrief.com/o/49436a00f14a4006beb9431081815108/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-33215669d8c24d05adc69794b234c685@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -37582,22 +37582,6 @@ DESCRIPTION:FEDERAL AVIATION ADMINISTRATION\nDeadline: 2027-01-20 12:00 UT
  ain in the United States (17 U.S.C. 105). Unofficial\; always check the o
  fficial notice.
 URL:https://setasidebrief.com/o/e95de9b5f7ac41d39f35ab29f6d651b6/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-49436a00f14a4006beb9431081815108@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Closes: US Wildland Fire Service Large Airtankers
-DESCRIPTION:DEPARTMENTAL OFFICES\nDeadline: 2027-01-20 13:00 UTC-07:00\nDe
- tails: https://setasidebrief.com/o/49436a00f14a4006beb9431081815108/\nOff
- icial notice: https://sam.gov/opp/49436a00f14a4006beb9431081815108/view\n
- Source: SAM.gov Contract Opportunities (U.S. General Services Administrat
- ion)\, retrieved 2026-12-26. U.S. government work\; public domain in the 
- United States (17 U.S.C. 105). Unofficial\; always check the official not
- ice.
-URL:https://setasidebrief.com/o/49436a00f14a4006beb9431081815108/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -39762,21 +39746,6 @@ URL:https://setasidebrief.com/o/ec030e7392bc44adbb685383886b8fe0/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:contract-radar-f68953aaabaf4630ac09551d8f228eea@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:Closes: Williams Ranger Station Office Building Repairs
-DESCRIPTION:FOREST SERVICE\nDeadline: 2027-01-27 00:00 UTC-07:00\nDetails:
-  https://setasidebrief.com/o/f68953aaabaf4630ac09551d8f228eea/\nOfficial 
- notice: https://sam.gov/opp/f68953aaabaf4630ac09551d8f228eea/view\nSource
- : SAM.gov Contract Opportunities (U.S. General Services Administration)\,
-  retrieved 2026-12-26. U.S. government work\; public domain in the United
-  States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/f68953aaabaf4630ac09551d8f228eea/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:contract-radar-917b2755d7b04e7b86ac897f50fac4a4@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270127
@@ -39789,6 +39758,21 @@ DESCRIPTION:FOREST SERVICE\nDeadline: 2027-01-27 00:00 UTC-07:00\nDetails:
   retrieved 2026-12-26. U.S. government work\; public domain in the United
   States (17 U.S.C. 105). Unofficial\; always check the official notice.
 URL:https://setasidebrief.com/o/917b2755d7b04e7b86ac897f50fac4a4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-f68953aaabaf4630ac09551d8f228eea@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Closes: Williams Ranger Station Office Building Repairs
+DESCRIPTION:FOREST SERVICE\nDeadline: 2027-01-27 00:00 UTC-07:00\nDetails:
+  https://setasidebrief.com/o/f68953aaabaf4630ac09551d8f228eea/\nOfficial 
+ notice: https://sam.gov/opp/f68953aaabaf4630ac09551d8f228eea/view\nSource
+ : SAM.gov Contract Opportunities (U.S. General Services Administration)\,
+  retrieved 2026-12-26. U.S. government work\; public domain in the United
+  States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/f68953aaabaf4630ac09551d8f228eea/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -39824,6 +39808,21 @@ URL:https://setasidebrief.com/o/140da6856e304b7587276ed607b97f35/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:contract-radar-637705ba18954997962f3ba6812be1ea@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Closes: Williams Ranger Station Office Building Repairs
+DESCRIPTION:FOREST SERVICE\nDeadline: 2027-01-27 12:00 UTC-07:00\nDetails:
+  https://setasidebrief.com/o/637705ba18954997962f3ba6812be1ea/\nOfficial 
+ notice: https://sam.gov/opp/637705ba18954997962f3ba6812be1ea/view\nSource
+ : SAM.gov Contract Opportunities (U.S. General Services Administration)\,
+  retrieved 2026-12-26. U.S. government work\; public domain in the United
+  States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/637705ba18954997962f3ba6812be1ea/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:contract-radar-48815bd7f8e945af86fcc4149d2ea9fb@setasidebrief.com
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270127
@@ -39855,21 +39854,6 @@ DESCRIPTION:FEDERAL PRISON SYSTEM / BUREAU OF PRISONS\nDeadline: 2027-01-2
  public domain in the United States (17 U.S.C. 105). Unofficial\; always c
  heck the official notice.
 URL:https://setasidebrief.com/o/73a901591e234052af01d01aed349c33/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:contract-radar-637705ba18954997962f3ba6812be1ea@setasidebrief.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:Closes: Williams Ranger Station Office Building Repairs
-DESCRIPTION:FOREST SERVICE\nDeadline: 2027-01-27 12:00 UTC-07:00\nDetails:
-  https://setasidebrief.com/o/637705ba18954997962f3ba6812be1ea/\nOfficial 
- notice: https://sam.gov/opp/637705ba18954997962f3ba6812be1ea/view\nSource
- : SAM.gov Contract Opportunities (U.S. General Services Administration)\,
-  retrieved 2026-12-26. U.S. government work\; public domain in the United
-  States (17 U.S.C. 105). Unofficial\; always check the official notice.
-URL:https://setasidebrief.com/o/637705ba18954997962f3ba6812be1ea/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -40115,6 +40099,21 @@ DESCRIPTION:DEPT OF THE ARMY\nDeadline: 2027-01-28 14:00 UTC-05:00\nDetail
  \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
  ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
 URL:https://setasidebrief.com/o/eb39d3ea08624362b6a3108a37243cc6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:contract-radar-910cae0e739a46198b2e35d0ccbb91a5@setasidebrief.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Closes: Saint Juliens Creek\, Bldg 81 Warehouse Renovations
+DESCRIPTION:DEPT OF THE NAVY\nDeadline: 2027-01-28 14:00 UTC-05:00\nDetail
+ s: https://setasidebrief.com/o/910cae0e739a46198b2e35d0ccbb91a5/\nOfficia
+ l notice: https://sam.gov/opp/910cae0e739a46198b2e35d0ccbb91a5/view\nSour
+ ce: SAM.gov Contract Opportunities (U.S. General Services Administration)
+ \, retrieved 2026-12-26. U.S. government work\; public domain in the Unit
+ ed States (17 U.S.C. 105). Unofficial\; always check the official notice.
+URL:https://setasidebrief.com/o/910cae0e739a46198b2e35d0ccbb91a5/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

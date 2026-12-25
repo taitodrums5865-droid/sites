@@ -11,22 +11,6 @@ X-WR-CALDESC:Deadlines from Find a Tender and Contracts Finder (UK governm
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:uk-tenders-fts-07c261@standstill.uk
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Closes: Independent Person for WYPF
-DESCRIPTION:City of Bradford Metropolitan District Council | Max: £30\,00
- 0\nDeadline: 2026-12-25 17:00 UTC\nDetails: https://standstill.uk/o/fts-0
- 7c261/\nOfficial notice: https://www.find-tender.service.gov.uk/Notice/11
- 1113-2026\nSource: Find a Tender and Contracts Finder (UK government)\, r
- etrieved 2026-12-26. Contains public sector information licensed under th
- e Open Government Licence v3.0. Unofficial\; always check the official no
- tice.
-URL:https://standstill.uk/o/fts-07c261/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:uk-tenders-fts-07c977@standstill.uk
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261228
