@@ -1,6 +1,6 @@
 # Standstill UK Tenders
 
-> UK public sector tenders open now, searchable by closing date, region, CPV code, buyer and value. Free, updated daily from Find a Tender and Contracts Finder.
+> UK public sector tenders open now, searchable by closing date, region, CPV code, buyer and value. Free, updated to 2026-12-27 from Find a Tender and Contracts Finder.
 
 Guides are researched from official sources, cite them, and are reviewed regularly.
 
