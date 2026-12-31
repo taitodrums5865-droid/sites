@@ -1,0 +1,85 @@
+/* design/完成図.png(幅1024)の座標をそのまま使う。--u = 完成図の1px。700px以下は上から順に積む */
+:root{--u:min(100vw / 1024,1px);--ink:#1b2330;--sub:#4d5a68;--soft:#eaf2fa;--bar:#e6eff7;--line:#b9c2cf;--accent:#1a5a82;
+  --head:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--body:"Hiragino Sans","Noto Sans JP",Meiryo,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:calc(20*var(--u))/1.9 var(--body);overflow-wrap:anywhere;line-break:strict}
+a{color:var(--accent);text-underline-offset:.3em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.45;margin:0;word-break:auto-phrase;text-wrap:balance}
+ul{list-style:none;margin:0;padding:0}
+img{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}
+.in{width:calc(1024*var(--u));margin:0 auto;padding:0 calc(54*var(--u))}
+header .in{height:calc(93*var(--u));display:flex;align-items:center;justify-content:space-between;padding:0 calc(58*var(--u)) calc(3*var(--u)) calc(69*var(--u))}
+header a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.brand{font:600 calc(41*var(--u))/1 var(--head)}
+nav{display:flex;gap:calc(46*var(--u));font-size:calc(21*var(--u))}
+.pr{margin:0;background:var(--bar);height:calc(50*var(--u));display:flex;align-items:center;justify-content:center;font-size:calc(21*var(--u));padding-bottom:calc(4*var(--u))}
+.hero{background:var(--soft);margin-top:calc(14*var(--u));height:calc(525*var(--u));padding-top:calc(30*var(--u));text-align:center}
+.hero h1{letter-spacing:.008em;font-size:calc(53*var(--u));height:calc(80*var(--u));line-height:calc(80*var(--u))}
+.hero p{margin:0;letter-spacing:.055em;font-size:calc(26*var(--u));height:calc(44*var(--u));line-height:calc(44*var(--u))}
+.btn{display:flex;align-items:center;justify-content:center;width:calc(365*var(--u));height:calc(65*var(--u));margin:calc(19*var(--u)) auto calc(30*var(--u));background:var(--accent);color:#fff;font-size:calc(24*var(--u));text-decoration:none}
+.shelf{display:flex;gap:calc(22.5*var(--u));padding:0 calc(13*var(--u))}
+.shelf a{width:calc(160*var(--u));height:calc(226*var(--u))}
+h2{font-size:calc(43.5*var(--u))}
+.top h2{height:calc(64*var(--u));line-height:calc(64*var(--u))}
+.columns{padding-top:calc(32*var(--u))}
+.columns li{display:flex;gap:calc(38*var(--u));padding:calc(23*var(--u)) 0 0 calc(6*var(--u))}
+.columns .covers{display:flex;gap:calc(22*var(--u));flex:none}
+.columns .covers a{width:calc(139*var(--u));height:calc(194*var(--u))}
+.columns h3{letter-spacing:-.03em;margin-top:calc(-2*var(--u));font-size:calc(32*var(--u));line-height:calc(50*var(--u))}
+.columns .more{display:inline-flex;align-items:center;min-height:44px;margin-top:calc(16*var(--u));font-size:calc(25*var(--u))}
+.days{padding:calc(50*var(--u)) calc(48*var(--u)) calc(64*var(--u))}
+.days h2{padding-left:calc(6*var(--u))}
+.days>ul>li{position:relative;border-top:1px solid var(--line)}
+.days>ul>li:first-child{border:0;margin-top:calc(9*var(--u))}
+.days time{position:absolute;left:calc(9*var(--u));top:calc(28*var(--u));font:500 calc(52*var(--u))/calc(76*var(--u)) var(--head);letter-spacing:-.045em}
+.days ul ul{margin-left:calc(229*var(--u))}
+.days ul ul li+li{border-top:1px solid #e3e8ee}
+.book{display:grid;grid-template-columns:calc(98*var(--u)) 1fr;gap:0 calc(39*var(--u));align-items:center;min-height:calc(139*var(--u));padding:calc(13*var(--u)) 0;color:var(--ink);text-decoration:none}
+.book i{height:calc(113*var(--u))}
+.book b{display:block;font:600 calc(30*var(--u))/1.4 var(--head)}
+.book small{display:block;font-size:calc(22*var(--u));line-height:1.7;color:var(--sub)}
+.days ul ul li:first-child .book i{align-self:start}
+.nw{white-space:nowrap}
+.book:hover b{text-decoration:underline}
+.text{padding-top:calc(48*var(--u));padding-bottom:calc(72*var(--u))}
+.text>*{max-width:calc(800*var(--u));margin-inline:auto}
+.text h1{font-size:calc(44*var(--u));margin-bottom:calc(24*var(--u))}
+.text h2{font-size:calc(34*var(--u));margin-top:calc(72*var(--u));margin-bottom:calc(20*var(--u))}
+.text h3{font-size:calc(25*var(--u));margin-top:calc(36*var(--u));margin-bottom:calc(8*var(--u))}
+.text p{margin-top:0;margin-bottom:1.2em}
+.text ul{border-top:1px solid var(--line);margin-bottom:1.5em}.text li{border-bottom:1px solid var(--line);padding:.7em 0}
+.text a[href^="mailto:"]{display:inline-block;padding:12px 0}
+.text .buy{display:inline-flex;align-items:center;text-align:center;word-break:auto-phrase;min-height:48px;padding:.4em 1.5em;background:var(--accent);color:#fff;text-decoration:none;line-height:1.5}
+.note{color:var(--sub);font-size:calc(18*var(--u))}
+.text .shelf{border:0;padding:0;gap:calc(24*var(--u));margin-bottom:calc(32*var(--u))}
+footer{background:var(--soft);padding:calc(32*var(--u)) 0;font-size:calc(18*var(--u))}
+footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:1.5em;color:var(--ink)}
+@media (min-width:701px) and (max-width:900px){:root{--u:.88px}.in{width:auto;max-width:100%}.shelf{gap:1.5vw}.shelf a{width:auto;flex:1}}
+@media (max-width:700px){
+  body{font-size:17px}
+  .in,header .in{width:auto;padding-left:20px;padding-right:20px}
+  header .in{height:56px}.brand{font-size:21px}nav{gap:14px;font-size:14px}nav a:last-child{display:none}
+  .pr{height:auto;padding:6px 20px;letter-spacing:0;font-size:14px;line-height:1.5}
+  .hero{margin-top:0;height:auto;padding:36px 0 28px}
+  .hero h1{font-size:30px;height:auto;line-height:1.45}
+  .hero p{font-size:15px;letter-spacing:0;height:auto;line-height:1.7;margin-top:12px}
+  .btn{width:auto;height:52px;font-size:17px;margin:20px 0 28px}
+  .shelf{gap:10px;padding:0}.shelf a{flex:1;width:auto;height:auto;aspect-ratio:5/7}
+  .hero .shelf a:nth-child(n+4){display:none}
+  h2,.top h2{font-size:26px;height:auto;line-height:1.5}
+  .columns{padding-top:44px}
+  .columns li{display:block;padding:16px 0 0}
+  .columns .covers{gap:10px}.columns .covers a{flex:1;width:auto;height:auto;aspect-ratio:5/7}
+  .columns h3{font-size:21px;line-height:1.55;margin-top:16px}.columns .more{font-size:17px;margin-top:4px}
+  .days{padding-top:44px;padding-bottom:48px}.days h2{padding:0 0 12px}
+  .days>ul>li,.days>ul>li:first-child{border-top:1px solid var(--line);margin:0;padding:12px 0 4px}
+  .days time{position:static;font-size:30px;line-height:1.4}
+  .days ul ul{margin:0}
+  .book{grid-template-columns:60px 1fr;gap:0 16px;min-height:96px;padding:8px 0}.book i{height:80px}
+  .book b{font-size:18px;line-height:1.5}.book small{font-size:14px}
+  .text{padding-top:28px;padding-bottom:56px}
+  .text h1{font-size:26px;margin-bottom:16px}.text h2{font-size:22px;margin:48px 0 14px}.text h3{font-size:18px;margin:28px 0 6px}
+  .text>*{max-width:none}.text .buy{display:flex;justify-content:center}.text .shelf{gap:10px}.note{font-size:14px;line-height:1.7}
+  footer{font-size:14px;padding:20px 0}
+}
